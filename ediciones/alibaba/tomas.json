@@ -1,0 +1,110 @@
+{
+ "voz": "videos/voz-29-voz.m4a",
+ "salida": "out/alibaba.mp4",
+ "titulo": [
+  "¿Alibaba es",
+  "lo más barato?"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-29-palabras-fix.json",
+ "claves": [
+  "alibaba",
+  "barato",
+  "plataforma",
+  "fábrica",
+  "carteras",
+  "sets",
+  "bolsas",
+  "cajas",
+  "tiktok",
+  "marketplace",
+  "enseño",
+  "china",
+  "casa",
+  "funciona"
+ ],
+ "reemplazos": {
+  "conse": "conocen",
+  "fabrica,": "fábrica,",
+  "Comenta": "Comenta"
+ },
+ "tomas": [
+  {
+   "hasta": 2.2,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 4.1,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 19.0
+  },
+  {
+   "hasta": 5.5,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 7.1,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 29.0
+  },
+  {
+   "hasta": 8.3,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 21.0
+  },
+  {
+   "hasta": 10.1,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 16.5
+  },
+  {
+   "hasta": 11.7,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 13.7,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 24.0
+  },
+  {
+   "hasta": 14.9,
+   "clip": "videos/broll/mk-7477.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 16.4,
+   "clip": "videos/clip-v-1080.mp4",
+   "desde": 2.2
+  },
+  {
+   "hasta": 17.99,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 33.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 5.9,
+   "a": 7.1,
+   "grande": "$11",
+   "cursiva": "cada una",
+   "cursiva_de": 6.3
+  },
+  {
+   "de": 7.7,
+   "a": 8.3,
+   "grande": "$17",
+   "cursiva": "dólares",
+   "cursiva_de": 8.0
+  }
+ ],
+ "ocultar_subs": [
+  [
+   5.45,
+   8.3
+  ]
+ ]
+}

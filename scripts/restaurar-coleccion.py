@@ -29,6 +29,7 @@ limpias = {   # salida: (entrada, filtro, duración máx.)
  'videos/clip-t-1080.mp4': ('videos/clip-t.mp4', E, None),
  'videos/clip-u-1080.mp4': ('videos/clip-u.mov', E, None),
  'videos/clip-ab-1080.mp4': ('videos/clip-ab.mov', E, None),
+ 'videos/clip-ac-1080.mp4': ('videos/clip-ac.mov', E, None),
  'videos/clip-n-ajustado.mp4': ('videos/clip-n.mov', 'setpts=PTS/1.1376,fps=30,' + E, None),   # acelerado para el audio voz-7 (ediciones/puerta-de-tu-casa)
 }
 for out, (src, vf, dur) in limpias.items():

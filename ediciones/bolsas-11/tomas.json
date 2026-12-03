@@ -1,0 +1,104 @@
+{
+ "voz": "videos/voz-32.m4a",
+ "salida": "out/bolsas-11.mp4",
+ "titulo": [
+  "BOLSAS A",
+  "SOLO $11"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-32-palabras-fix.json",
+ "claves": [
+  "bolsas",
+  "muchachas",
+  "colores",
+  "modelos",
+  "proveedores",
+  "china",
+  "vender",
+  "poquitas",
+  "piden",
+  "casa",
+  "puerta",
+  "enseñe",
+  "pedido",
+  "china"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 2.0,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 2.6,
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 3.4,
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 12.5
+  },
+  {
+   "hasta": 4.8,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 5.4,
+   "clip": "videos/broll/mk-6796.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 6.8,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 7.7,
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 8.8,
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 14.5
+  },
+  {
+   "hasta": 11.1,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 12.6,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 14.5,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 15.0
+  },
+  {
+   "hasta": 16.52,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 12.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 0.5,
+   "a": 1.9,
+   "grande": "$11",
+   "cursiva": "cada una",
+   "cursiva_de": 0.8
+  }
+ ],
+ "ocultar_subs": [
+  [
+   0.0,
+   1.9
+  ]
+ ]
+}

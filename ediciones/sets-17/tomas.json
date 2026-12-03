@@ -1,0 +1,104 @@
+{
+ "voz": "videos/voz-31.m4a",
+ "salida": "out/sets-17.mp4",
+ "titulo": [
+  "Sets a $17"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-31-palabras-fix.json",
+ "claves": [
+  "ropa",
+  "sets",
+  "china",
+  "precios",
+  "gente",
+  "enseñar",
+  "pedido",
+  "tiempo",
+  "proveedores",
+  "seguros",
+  "acompañamiento",
+  "proceso",
+  "china",
+  "whatsapp",
+  "perfil"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 2.2,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 3.4,
+   "clip": "videos/broll/mk-7024.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 4.8,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 6.5,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 3.5
+  },
+  {
+   "hasta": 8.0,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 10.1,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 8.5
+  },
+  {
+   "hasta": 12.6,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 14.0,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 16.0
+  },
+  {
+   "hasta": 15.3,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 21.0
+  },
+  {
+   "hasta": 16.6,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 18.7,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 17.0
+  },
+  {
+   "hasta": 19.99,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 11.5
+  }
+ ],
+ "textos": [
+  {
+   "de": 3.8,
+   "a": 4.9,
+   "grande": "$17",
+   "cursiva": "el set",
+   "cursiva_de": 4.2
+  }
+ ],
+ "ocultar_subs": [
+  [
+   3.1,
+   4.9
+  ]
+ ]
+}

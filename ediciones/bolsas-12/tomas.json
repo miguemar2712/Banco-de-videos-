@@ -1,0 +1,116 @@
+{
+ "voz": "videos/voz-34.m4a",
+ "salida": "out/bolsas-12.mp4",
+ "titulo": [
+  "BOLSAS A",
+  "SOLO $12"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-34-palabras.json",
+ "claves": [
+  "cuestan",
+  "bolsas",
+  "china",
+  "modelo",
+  "colores",
+  "historias",
+  "piden",
+  "enseño",
+  "conseguirlas",
+  "envío",
+  "pedido",
+  "casa",
+  "importar",
+  "bellezas",
+  "china",
+  "empezar"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 1.5,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 2.1,
+   "clip": "videos/broll/mk-7035.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 2.9,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 1.5
+  },
+  {
+   "hasta": 3.9,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 4.8,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 9.8
+  },
+  {
+   "hasta": 6.1,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 7.7,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 12.3
+  },
+  {
+   "hasta": 8.4,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 9.3,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 10.3,
+   "clip": "videos/broll/mk-7035.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 11.2,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 12.5,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 14.6,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 16.29,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 7.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 2.05,
+   "a": 2.9,
+   "grande": "$12",
+   "cursiva": "dólares",
+   "cursiva_de": 2.3
+  }
+ ],
+ "ocultar_subs": [
+  [
+   1.95,
+   2.9
+  ]
+ ]
+}

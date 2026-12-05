@@ -1,0 +1,106 @@
+{
+ "voz": "videos/voz-36-voz.m4a",
+ "salida": "out/acceso-proveedores.mp4",
+ "titulo": [
+  "Proveedores",
+  "de China"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-36-palabras.json",
+ "claves": [
+  "proveedores",
+  "china",
+  "bolsas",
+  "perfumes",
+  "tenis",
+  "ropa",
+  "productos",
+  "fábrica",
+  "viajar",
+  "cantidades",
+  "comunidad",
+  "importar",
+  "casa",
+  "vender",
+  "negocio",
+  "whatsapp"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 1.7,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 2.8,
+   "clip": "videos/broll/mk-36351.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 3.5,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 4.1,
+   "clip": "videos/clip-g-limpio.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 4.4,
+   "clip": "videos/clip-ab-1080.mp4",
+   "desde": 16.5
+  },
+  {
+   "hasta": 5.2,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 11.5
+  },
+  {
+   "hasta": 7.2,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 8.5,
+   "clip": "videos/broll/mk-27989.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 10.1,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 11.8,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 10.0
+  },
+  {
+   "hasta": 12.8,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 14.2,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 15.0
+  },
+  {
+   "hasta": 15.8,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 17.5,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 18.0
+  },
+  {
+   "hasta": 18.59,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 7.5
+  }
+ ]
+}

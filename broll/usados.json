@@ -32,6 +32,12 @@
  "7035": [
   "bolsas-12"
  ],
+ "7144": [
+  "bolsas-20"
+ ],
+ "46806": [
+  "bolsas-20"
+ ],
  "31019": [
   "caja-de-china"
  ],
@@ -69,10 +75,12 @@
   "cotizacion-ddp"
  ],
  "7023": [
-  "dejar-de-pagar-35"
+  "dejar-de-pagar-35",
+  "dejar-de-pagar-35-v2"
  ],
  "47012": [
-  "dejar-de-pagar-35"
+  "dejar-de-pagar-35",
+  "dejar-de-pagar-35-v2"
  ],
  "22133": [
   "envio-ddp"

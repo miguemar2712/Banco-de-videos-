@@ -1,0 +1,161 @@
+{
+ "voz": "videos/voz-37-voz.m4a",
+ "salida": "out/dejar-de-pagar-35.mp4",
+ "titulo": [
+  "Bolsas desde",
+  "$10 dólares"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-37-palabras-fix.json",
+ "claves": [
+  "bolsas",
+  "ganancia",
+  "conocer",
+  "modelos",
+  "hermosos",
+  "calidad",
+  "proveedores",
+  "china",
+  "negocio",
+  "vender",
+  "comprar",
+  "chinitos",
+  "variedad",
+  "marketplace",
+  "tiktok",
+  "capital",
+  "fabricantes",
+  "margen",
+  "lista"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 1.2,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 4.2,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 5.3,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 4.5
+  },
+  {
+   "hasta": 6.8,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 8.4,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 11.1,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 13.5,
+   "clip": "videos/broll/mk-7023.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 15.8,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 19.5
+  },
+  {
+   "hasta": 17.1,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 21.0
+  },
+  {
+   "hasta": 19.8,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 24.0
+  },
+  {
+   "hasta": 21.4,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 33.0
+  },
+  {
+   "hasta": 23.5,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 22.3
+  },
+  {
+   "hasta": 26.2,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 17.0
+  },
+  {
+   "hasta": 29.6,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 9.5
+  },
+  {
+   "hasta": 31.4,
+   "clip": "videos/broll/mk-47012.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 32.99,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 36.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 1.3,
+   "a": 2.5,
+   "grande": "$35 o $40",
+   "cursiva": "dólares",
+   "cursiva_de": 2.2
+  },
+  {
+   "de": 6.9,
+   "a": 7.3,
+   "grande": "$10"
+  },
+  {
+   "de": 7.3,
+   "a": 7.9,
+   "grande": "$11"
+  },
+  {
+   "de": 7.9,
+   "a": 8.4,
+   "grande": "$12",
+   "cursiva": "dólares",
+   "cursiva_de": 8.1
+  },
+  {
+   "de": 9.7,
+   "a": 11.1,
+   "grande": "$20 a $36",
+   "cursiva": "calidad alta",
+   "cursiva_de": 10.0
+  }
+ ],
+ "ocultar_subs": [
+  [
+   1.2,
+   2.6
+  ],
+  [
+   6.8,
+   8.4
+  ],
+  [
+   9.5,
+   11.1
+  ]
+ ]
+}

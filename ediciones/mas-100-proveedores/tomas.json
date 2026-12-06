@@ -1,0 +1,145 @@
+{
+ "voz": "videos/voz-39-voz.m4a",
+ "salida": "out/mas-100-proveedores.mp4",
+ "titulo": [
+  "Más de 100",
+  "proveedores"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-39-palabras-fix.json",
+ "claves": [
+  "importar",
+  "china",
+  "comprarle",
+  "programa",
+  "importación",
+  "rubros",
+  "ropa",
+  "accesorios",
+  "perfumes",
+  "zapatos",
+  "joyitas",
+  "pagar",
+  "cotización",
+  "casa",
+  "proveedores"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 1.0,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 1.5,
+   "clip": "videos/broll/mk-6855.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 2.8,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 3.4,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 4.4,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 16.0
+  },
+  {
+   "hasta": 5.4,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 6.6,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 6.9,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 12.0
+  },
+  {
+   "hasta": 7.7,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 8.1,
+   "clip": "videos/clip-g-limpio.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 8.6,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 21.0
+  },
+  {
+   "hasta": 9.1,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 10.0
+  },
+  {
+   "hasta": 10.3,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 15.0
+  },
+  {
+   "hasta": 11.4,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 12.4,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 23.5
+  },
+  {
+   "hasta": 13.9,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 15.0,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 17.0
+  },
+  {
+   "hasta": 15.8,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 24.5
+  },
+  {
+   "hasta": 16.4,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 17.49,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 19.5
+  }
+ ],
+ "textos": [
+  {
+   "de": 4.2,
+   "a": 5.4,
+   "grande": "+100",
+   "cursiva": "proveedores",
+   "cursiva_de": 4.6
+  }
+ ],
+ "ocultar_subs": [
+  [
+   3.9,
+   5.4
+  ]
+ ]
+}

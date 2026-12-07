@@ -61,7 +61,8 @@
     "'Proveedores/fábrica': SÍ le gusta una FÁBRICA con trabajadores caminando (ej. 23378, 23696); NO personas de oficina/traje (pareja 23237).",
     "LOGO: volvió al MAPA de China grande con título Playfair (dijo 'es el mapa'). La bandera en círculo queda solo si la pide ('logo':'bandera').",
     "Quiere MÁS clips relacionados ('de IA'): ~4–5 por video de 20 s (no solo 2), intercalados con su mercancía.",
-    "RITMO: no quedarse pegado en una misma toma; cambiar de toma cada ~1–1,5 s (máx. ~2 s), variando partes del video."
+    "RITMO: no quedarse pegado en una misma toma; cambiar de toma cada ~1–1,5 s (máx. ~2 s), variando partes del video.",
+    "Si un video nuevo suyo trae las mismas tomas que el video anterior (mismo material grabado), NO repetir esas tomas: usar otras de su colección (p. ej. clip-o, clip-t, clip-f, clip-ag, clip-j)."
   ],
   "nicho": "Importaciones desde China. Usa marketing digital en redes para atraer clientes a su programa de importación (incluye proveedores seguros y confiables).",
   "objetivo": "Vender su programa de importación: cada video debe generar confianza y cerrar con CTA hacia el programa.",

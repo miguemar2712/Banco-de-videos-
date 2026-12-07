@@ -1,0 +1,86 @@
+{
+ "voz": "videos/voz-40-voz.m4a",
+ "salida": "out/importar-miles.mp4",
+ "titulo": [
+  "Importar",
+  "desde China"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-40-palabras.json",
+ "claves": [
+  "importar",
+  "china",
+  "miles",
+  "dólares",
+  "directo",
+  "proveedores",
+  "revendiendo",
+  "ciudad",
+  "cero",
+  "comenta",
+  "información"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 1.0,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 0
+  },
+  {
+   "hasta": 1.5,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 2.2
+  },
+  {
+   "hasta": 2.4,
+   "clip": "videos/broll/mk-35866.mp4",
+   "desde": 5
+  },
+  {
+   "hasta": 3.6,
+   "clip": "videos/broll/mk-47005.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 4.4,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 3.2
+  },
+  {
+   "hasta": 5.4,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 4.3
+  },
+  {
+   "hasta": 6.3,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 6.3
+  },
+  {
+   "hasta": 7.2,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 8.2
+  },
+  {
+   "hasta": 8.2,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 10.4
+  },
+  {
+   "hasta": 9.3,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 10.3,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 11.7,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 1.2
+  }
+ ]
+}

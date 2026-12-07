@@ -35,6 +35,7 @@ limpias = {   # salida: (entrada, filtro, duración máx.)
  'videos/clip-aj-limpio.mp4': ('videos/clip-aj.mov', "delogo=x=180:y=598:w=330:h=120:enable='between(t,23.3,33.5)',scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p", None),
  'videos/clip-ak-1080.mp4': ('videos/clip-ak.mov', 'scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p', None),
  'videos/clip-al-1080.mp4': ('videos/clip-al.mov', E, None),
+ 'videos/clip-am-1080.mp4': ('videos/clip-am.mov', E, None),
  'videos/clip-ai-1080.mp4': ('videos/clip-ai.mov', 'scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p', None),
  'videos/clip-ae-limpio.mp4': ('videos/clip-ae.mov', "delogo=x=232:y=952:w=236:h=226:enable='gte(t,10.7)',delogo=x=262:y=535:w=200:h=70:enable='gte(t,10.7)'," + E, None),
  'videos/clip-n-ajustado.mp4': ('videos/clip-n.mov', 'setpts=PTS/1.1376,fps=30,' + E, None),   # acelerado para el audio voz-7 (ediciones/puerta-de-tu-casa)

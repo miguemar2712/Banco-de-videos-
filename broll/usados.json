@@ -247,7 +247,8 @@
   "puerta-de-tu-casa-v2"
  ],
  "47005": [
-  "puerta-de-tu-casa-v2"
+  "puerta-de-tu-casa-v2",
+  "importar-miles"
  ],
  "30125": [
   "que-importar",
@@ -348,5 +349,8 @@
  ],
  "23378": [
   "vender-desde-casa"
+ ],
+ "35866": [
+  "importar-miles"
  ]
 }

@@ -1,0 +1,286 @@
+{
+ "voz": "videos/voz-41-voz.m4a",
+ "salida": "out/bolsas-desde-8.mp4",
+ "titulo": [
+  "Bolsas desde",
+  "$8"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-41-palabras.json",
+ "claves": [
+  "bolsas",
+  "ganancia",
+  "hermosos",
+  "proveedores",
+  "china",
+  "negocio",
+  "comprar",
+  "chinitos",
+  "variedad",
+  "capital",
+  "pieza",
+  "unidos",
+  "intermediarios",
+  "origen",
+  "perfil",
+  "escríbeme",
+  "empezar"
+ ],
+ "reemplazos": {
+  "6": "sí",
+  "sabías": "¿Sabías"
+ },
+ "tomas": [
+  {
+   "hasta": 1.0,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 0
+  },
+  {
+   "hasta": 1.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 1.8
+  },
+  {
+   "hasta": 2.3,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 2.9,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 0.8
+  },
+  {
+   "hasta": 3.6,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 2.4
+  },
+  {
+   "hasta": 4.4,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 5.6,
+   "clip": "videos/broll/mk-47517.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 6.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 7.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 8.4,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 3.6
+  },
+  {
+   "hasta": 9.2,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 1.2
+  },
+  {
+   "hasta": 9.8,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 4.8
+  },
+  {
+   "hasta": 10.4,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 11.0,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 12.2,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 5.2
+  },
+  {
+   "hasta": 13.3,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 6.8
+  },
+  {
+   "hasta": 14.4,
+   "clip": "videos/broll/mk-39462.mp4",
+   "desde": 0
+  },
+  {
+   "hasta": 15.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 2.8
+  },
+  {
+   "hasta": 16.6,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 17.9,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 7.4
+  },
+  {
+   "hasta": 19.1,
+   "clip": "videos/broll/mk-30393.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 20.2,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 0.4
+  },
+  {
+   "hasta": 21.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 11.5
+  },
+  {
+   "hasta": 22.4,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 4.4
+  },
+  {
+   "hasta": 23.8,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 6.4
+  },
+  {
+   "hasta": 25.0,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 26.6,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 16.0
+  },
+  {
+   "hasta": 27.0,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 18.0
+  },
+  {
+   "hasta": 28.3,
+   "clip": "videos/broll/mk-34290.mp4",
+   "desde": 3
+  },
+  {
+   "hasta": 29.6,
+   "clip": "videos/broll/mk-27988.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 30.7,
+   "clip": "videos/broll/mk-46901.mp4",
+   "desde": 3
+  },
+  {
+   "hasta": 31.6,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 19.5
+  },
+  {
+   "hasta": 32.6,
+   "clip": "videos/broll/mk-45703.mp4",
+   "desde": 6
+  },
+  {
+   "hasta": 33.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 1.5
+  },
+  {
+   "hasta": 34.5,
+   "clip": "videos/broll/mk-30393.mp4",
+   "desde": 8
+  },
+  {
+   "hasta": 35.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 3.3
+  },
+  {
+   "hasta": 36.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 5.6
+  },
+  {
+   "hasta": 37.5,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 7.8
+  },
+  {
+   "hasta": 38.6,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 14.5
+  },
+  {
+   "hasta": 39.75,
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 0.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 1.5,
+   "a": 2.3,
+   "grande": "$35"
+  },
+  {
+   "de": 2.3,
+   "a": 2.9,
+   "grande": "$40"
+  },
+  {
+   "de": 2.9,
+   "a": 3.6,
+   "grande": "$50",
+   "cursiva": "dólares",
+   "cursiva_de": 3.05
+  },
+  {
+   "de": 8.4,
+   "a": 8.8,
+   "grande": "$8"
+  },
+  {
+   "de": 8.8,
+   "a": 9.5,
+   "grande": "$12"
+  },
+  {
+   "de": 9.5,
+   "a": 9.75,
+   "grande": "$15"
+  },
+  {
+   "de": 9.75,
+   "a": 10.3,
+   "grande": "$20"
+  },
+  {
+   "de": 10.3,
+   "a": 11.0,
+   "grande": "$30"
+  },
+  {
+   "de": 25.6,
+   "a": 26.9,
+   "grande": "1",
+   "cursiva": "sola pieza",
+   "cursiva_de": 25.75
+  }
+ ]
+}

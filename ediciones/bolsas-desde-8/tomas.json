@@ -33,33 +33,33 @@
  "tomas": [
   {
    "hasta": 1.0,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 0
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 1.2
   },
   {
    "hasta": 1.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 1.8
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 4.5
   },
   {
    "hasta": 2.3,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 3.0
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 8.5
   },
   {
    "hasta": 2.9,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 0.8
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 11.5
   },
   {
    "hasta": 3.6,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 2.4
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 14.3
   },
   {
    "hasta": 4.4,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 4.0
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 1.0
   },
   {
    "hasta": 5.6,
@@ -68,48 +68,48 @@
   },
   {
    "hasta": 6.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 6.0
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 8.0
   },
   {
    "hasta": 7.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 7.0
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 2
   },
   {
    "hasta": 8.4,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 3.6
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 8.2
   },
   {
    "hasta": 9.2,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 1.2
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 10
   },
   {
    "hasta": 9.8,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 4.8
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 12
   },
   {
    "hasta": 10.4,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 0.2
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 16.3
   },
   {
    "hasta": 11.0,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 2.0
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 6
   },
   {
    "hasta": 12.2,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 5.2
+   "clip": "videos/clip-j-1080.mp4",
+   "desde": 3
   },
   {
    "hasta": 13.3,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 6.8
+   "clip": "videos/clip-j-1080.mp4",
+   "desde": 10
   },
   {
    "hasta": 14.4,
@@ -118,8 +118,8 @@
   },
   {
    "hasta": 15.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 2.8
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 13
   },
   {
    "hasta": 16.6,
@@ -128,8 +128,8 @@
   },
   {
    "hasta": 17.9,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 7.4
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 10
   },
   {
    "hasta": 19.1,
@@ -138,8 +138,8 @@
   },
   {
    "hasta": 20.2,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 0.4
+   "clip": "videos/clip-l-1080.mp4",
+   "desde": 1
   },
   {
    "hasta": 21.5,
@@ -148,13 +148,13 @@
   },
   {
    "hasta": 22.4,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 4.4
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 0.5
   },
   {
    "hasta": 23.8,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 6.4
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 14.5
   },
   {
    "hasta": 25.0,
@@ -198,8 +198,8 @@
   },
   {
    "hasta": 33.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 1.5
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 13
   },
   {
    "hasta": 34.5,
@@ -208,18 +208,18 @@
   },
   {
    "hasta": 35.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 3.3
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 2
   },
   {
    "hasta": 36.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 5.6
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 4
   },
   {
    "hasta": 37.5,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 7.8
+   "clip": "videos/clip-j-1080.mp4",
+   "desde": 15
   },
   {
    "hasta": 38.6,
@@ -228,8 +228,8 @@
   },
   {
    "hasta": 39.75,
-   "clip": "videos/clip-an-1080.mp4",
-   "desde": 0.0
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 3
   }
  ],
  "textos": [

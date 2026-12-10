@@ -26,7 +26,7 @@
   {
    "hasta": 0.8,
    "clip": "videos/clip-ap-1080.mp4",
-   "desde": 3.0
+   "desde": 0.0
   },
   {
    "hasta": 1.6,
@@ -55,8 +55,8 @@
   },
   {
    "hasta": 6.2,
-   "clip": "videos/broll/mk-18261.mp4",
-   "desde": 1
+   "clip": "videos/broll/mk-18262.mp4",
+   "desde": 7.2
   },
   {
    "hasta": 6.9,
@@ -90,8 +90,8 @@
   },
   {
    "hasta": 12.7,
-   "clip": "videos/clip-n-1080.mp4",
-   "desde": 0.5
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 1.0
   },
   {
    "hasta": 13.5,

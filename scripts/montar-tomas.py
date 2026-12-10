@@ -278,8 +278,8 @@ def main():
     for x in plan.get('textos', []):
         a, b = x['de'], x['a']
         def dt(txt, fuente, size, y, t0, lado):
-            txt = txt.replace('\\', '\\\\').replace("'", "’").replace(':', '\\:').replace('%', '\\%')
-            return (f",drawtext=fontfile={FUENTES}/{fuente}:text='{txt}':fontsize={size}:fontcolor=white:shadowcolor=black@0.45:"
+            txt = txt.replace('\\', '\\\\').replace("'", "’").replace(':', '\\:')
+            return (f",drawtext=fontfile={FUENTES}/{fuente}:expansion=none:text='{txt}':fontsize={size}:fontcolor=white:shadowcolor=black@0.45:"
                     f"shadowx=0:shadowy=7:x='(w-tw)/2{lado}360*pow(max(0\\,1-(t-{t0})/0.3)\\,3)':y={y}:"
                     f"alpha='min(1\\,max(0\\,(t-{t0})/0.12))':enable='between(t,{t0},{b})'")
         if x.get('grande'):

@@ -1,0 +1,148 @@
+{
+ "voz": "videos/voz-43-voz.m4a",
+ "salida": "out/combos-250.mp4",
+ "titulo": [
+  "Combos",
+  "emprendedores"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-43-palabras.json",
+ "claves": [
+  "importar",
+  "calidad",
+  "china",
+  "comenzar",
+  "capital",
+  "combos",
+  "emprendedores",
+  "emprendimiento",
+  "ganancia",
+  "proveedores",
+  "escríbeme",
+  "enseño"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 0.8,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 1.6,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 6.2
+  },
+  {
+   "hasta": 2.6,
+   "clip": "videos/broll/mk-36318.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 3.4,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 9.2
+  },
+  {
+   "hasta": 4.1,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 12.0
+  },
+  {
+   "hasta": 5.0,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 6.2,
+   "clip": "videos/broll/mk-18261.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 6.9,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 2.2
+  },
+  {
+   "hasta": 7.9,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 8.9,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 10.1,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 15.5
+  },
+  {
+   "hasta": 11.0,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 7.5
+  },
+  {
+   "hasta": 11.8,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 12.7,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 13.5,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 5.2
+  },
+  {
+   "hasta": 14.6,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 9.8
+  },
+  {
+   "hasta": 15.5,
+   "clip": "videos/broll/mk-27950.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 16.4,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 12.5
+  },
+  {
+   "hasta": 17.3,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 3.8
+  },
+  {
+   "hasta": 18.0,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 8.5
+  },
+  {
+   "hasta": 18.75,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 15.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 8.9,
+   "a": 10.1,
+   "grande": "$250",
+   "cursiva": "todo esto",
+   "cursiva_de": 9.05
+  },
+  {
+   "de": 13.5,
+   "a": 14.6,
+   "grande": "+100%",
+   "cursiva": "de ganancia",
+   "cursiva_de": 13.65
+  }
+ ]
+}

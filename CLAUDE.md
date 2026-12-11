@@ -85,3 +85,6 @@ Banco de Motion Graphics **Level Up** · creado por **José Sibú**.
 - **Nada de personas caminando** (mercados, bodegas, fábricas con gente) **ni tomas acercadas que se vean borrosas**.
 - **Nada de repartidores** en el b-roll; para "llega a mi casa" usa su propia caja.
 - Guiones listos: `GUIONES.md`.
+- **Logos de marcas/apps que menciona** en `assets/logos/` (ya está `temu.png`). Cuando diga la marca, ponlo encima ~1 s con el campo
+  `"imagenes"`: `{"de": 1.0, "a": 2.0, "img": "assets/logos/temu.png", "ancho": 378, "x": 360, "y": 590}` y usa
+  `"mapa_escala": 1.05, "mapa_y": 70` para que el título no lo tape (modelo: `ediciones/temu-vs-china-v2/tomas.json`).

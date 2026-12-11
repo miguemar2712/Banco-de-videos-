@@ -27,14 +27,9 @@
  "reemplazos": {},
  "tomas": [
   {
-   "hasta": 0.9,
-   "clip": "videos/clip-ar-1080.mp4",
-   "desde": 0.0
-  },
-  {
    "hasta": 1.25,
    "clip": "videos/clip-ar-1080.mp4",
-   "desde": 1.1
+   "desde": 0.0
   },
   {
    "hasta": 2.0,
@@ -119,7 +114,7 @@
   {
    "hasta": 15.9,
    "clip": "videos/clip-ar-1080.mp4",
-   "desde": 2.0
+   "desde": 11.5
   },
   {
    "hasta": 16.8,
@@ -134,7 +129,7 @@
   {
    "hasta": 18.9,
    "clip": "videos/clip-ar-1080.mp4",
-   "desde": 0.0
+   "desde": 16.0
   },
   {
    "hasta": 19.8,
@@ -186,5 +181,23 @@
    0,
    1.35
   ]
+ ],
+ "imagenes": [
+  {
+   "de": 0.97,
+   "a": 2.0,
+   "img": "assets/temu-logo.png",
+   "ancho": 378,
+   "y": 590,
+   "x": 360
+  },
+  {
+   "de": 4.7,
+   "a": 5.5,
+   "img": "assets/temu-logo.png",
+   "ancho": 378,
+   "y": 590,
+   "x": 360
+  }
  ]
 }

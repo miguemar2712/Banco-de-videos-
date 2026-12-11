@@ -324,6 +324,12 @@ def main():
         ass = os.path.join(carpeta, 'subs.ass')
         open(ass, 'w').write(hacer_ass(plan, total))
         cadena += f",subtitles=filename='{ass}':fontsdir='{fdir}'"
+    for j, x in enumerate(plan.get('imagenes', [])):   # imágenes encima (p. ej. logo de Temu cuando lo menciona): [{"de","a","img","ancho","y"}]
+        idx = nv + 1 + extra.count('-i')
+        extra += ['-loop', '1', '-i', os.path.join(RAIZ, x['img'])]
+        de, a = x['de'], x['a']
+        cadena += (f"[vi{j}];[{idx}:v]scale={x.get('ancho', 380)}:-1,format=rgba,fade=t=in:st={de}:d=0.1:alpha=1[im{j}];"
+                   f"[vi{j}][im{j}]overlay=x={x.get('x', '(W-w)/2')}:y={x.get('y', 590)}:enable='between(t,{de},{a})':shortest=1")
     audio = f'[{nv}:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000'
     sons = plan.get('sonidos', [])     # efectos SOLO si ella los pide: [{"t": 4.95, "archivo": "assets/sonidos/mk-866.mp3", "vol": .55}]
     if sons:

@@ -1,0 +1,190 @@
+{
+ "voz": "videos/voz-44-voz.m4a",
+ "salida": "out/temu-vs-china-v2.mp4",
+ "titulo": [
+  "Temu",
+  "vs China"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-44-palabras.json",
+ "claves": [
+  "temu",
+  "ropa",
+  "china",
+  "negocio",
+  "clienta",
+  "precio",
+  "proveedores",
+  "fábrica",
+  "intermediarios",
+  "real",
+  "visión",
+  "futuro",
+  "importando",
+  "perfil",
+  "información"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 0.9,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 1.25,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 1.1
+  },
+  {
+   "hasta": 2.0,
+   "clip": "videos/broll/mk-49381.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 2.6,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 3.4,
+   "clip": "videos/broll/mk-13312.mp4",
+   "desde": 4
+  },
+  {
+   "hasta": 4.0,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 28.0
+  },
+  {
+   "hasta": 4.7,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 5.5,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 4.6
+  },
+  {
+   "hasta": 6.5,
+   "clip": "videos/broll/mk-21326.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 7.0,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 17.5
+  },
+  {
+   "hasta": 8.0,
+   "clip": "videos/broll/mk-31011.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 9.0,
+   "clip": "videos/broll/mk-13948.mp4",
+   "desde": 8
+  },
+  {
+   "hasta": 9.9,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 11.0,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 11.7,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 23.0
+  },
+  {
+   "hasta": 12.8,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 26.0
+  },
+  {
+   "hasta": 13.6,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 10.5
+  },
+  {
+   "hasta": 14.6,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 21.5
+  },
+  {
+   "hasta": 15.9,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 16.8,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 27.0
+  },
+  {
+   "hasta": 17.9,
+   "clip": "videos/broll/mk-46988.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 18.9,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 19.8,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 18.5
+  },
+  {
+   "hasta": 20.8,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 24.5
+  },
+  {
+   "hasta": 22.1,
+   "clip": "videos/clip-ar-1080.mp4",
+   "desde": 15.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 0.2,
+   "a": 1.3,
+   "grande": "$200",
+   "cursiva": "en Temu",
+   "cursiva_de": 0.35,
+   "y": 1150
+  },
+  {
+   "de": 2.3,
+   "a": 3.4,
+   "grande": "$200",
+   "cursiva": "en China",
+   "cursiva_de": 2.45
+  },
+  {
+   "de": 16.0,
+   "a": 16.8,
+   "grande": "$200"
+  },
+  {
+   "de": 16.8,
+   "a": 17.9,
+   "grande": "$1,000",
+   "cursiva": "o mucho más",
+   "cursiva_de": 16.95
+  }
+ ],
+ "ocultar_subs": [
+  [
+   0,
+   1.35
+  ]
+ ]
+}

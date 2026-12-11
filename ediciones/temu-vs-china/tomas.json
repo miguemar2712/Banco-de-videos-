@@ -27,19 +27,19 @@
  "reemplazos": {},
  "tomas": [
   {
-   "hasta": 1.0,
-   "clip": "videos/broll/mk-46988.mp4",
-   "desde": 2
-  },
-  {
-   "hasta": 2.0,
-   "clip": "videos/clip-aq-1080.mp4",
+   "hasta": 1.8,
+   "clip": "videos/broll/mk-49381.mp4",
    "desde": 1.0
   },
   {
-   "hasta": 3.2,
+   "hasta": 2.6,
    "clip": "videos/clip-aq-1080.mp4",
    "desde": 7.0
+  },
+  {
+   "hasta": 3.4,
+   "clip": "videos/broll/mk-13312.mp4",
+   "desde": 4
   },
   {
    "hasta": 4.0,
@@ -52,14 +52,14 @@
    "desde": 9.0
   },
   {
-   "hasta": 5.5,
+   "hasta": 5.4,
    "clip": "videos/clip-aq-1080.mp4",
    "desde": 4.5
   },
   {
-   "hasta": 6.4,
-   "clip": "videos/clip-aq-1080.mp4",
-   "desde": 12.0
+   "hasta": 6.5,
+   "clip": "videos/broll/mk-21326.mp4",
+   "desde": 0.5
   },
   {
    "hasta": 7.0,
@@ -68,13 +68,13 @@
   },
   {
    "hasta": 8.0,
-   "clip": "videos/broll/mk-15596.mp4",
-   "desde": 2
+   "clip": "videos/broll/mk-31011.mp4",
+   "desde": 1
   },
   {
    "hasta": 9.0,
-   "clip": "videos/broll/mk-14631.mp4",
-   "desde": 4
+   "clip": "videos/broll/mk-13948.mp4",
+   "desde": 8
   },
   {
    "hasta": 9.9,
@@ -92,7 +92,7 @@
    "desde": 23.0
   },
   {
-   "hasta": 12.7,
+   "hasta": 12.8,
    "clip": "videos/clip-aq-1080.mp4",
    "desde": 26.0
   },
@@ -108,8 +108,8 @@
   },
   {
    "hasta": 15.9,
-   "clip": "videos/broll/mk-47016.mp4",
-   "desde": 1
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 2.0
   },
   {
    "hasta": 16.8,
@@ -118,8 +118,8 @@
   },
   {
    "hasta": 17.9,
-   "clip": "videos/clip-aq-1080.mp4",
-   "desde": 6.5
+   "clip": "videos/broll/mk-46988.mp4",
+   "desde": 2
   },
   {
    "hasta": 18.9,

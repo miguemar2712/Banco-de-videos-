@@ -1,0 +1,161 @@
+{
+ "voz": "videos/voz-46-voz.m4a",
+ "salida": "out/nuestra-comunidad.mp4",
+ "titulo": [
+  "Nuestra",
+  "comunidad"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-46-palabras.json",
+ "claves": [
+  "comunidad",
+  "agotador",
+  "importar",
+  "comenzar",
+  "proveedores",
+  "productos",
+  "cotizar",
+  "comprar",
+  "negocio",
+  "chicas",
+  "mercancía",
+  "eeuu",
+  "lista",
+  "cero",
+  "acompañamiento"
+ ],
+ "reemplazos": {
+  "eeuu": "EE. UU."
+ },
+ "tomas": [
+  {
+   "hasta": 0.8,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 1.5,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 2.3,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 5.5
+  },
+  {
+   "hasta": 3.2,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 4.4,
+   "clip": "videos/broll/mk-25575.mp4",
+   "desde": 6
+  },
+  {
+   "hasta": 5.4,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 2.2
+  },
+  {
+   "hasta": 6.6,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 3.5
+  },
+  {
+   "hasta": 7.6,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 9.2
+  },
+  {
+   "hasta": 8.3,
+   "clip": "videos/broll/mk-31042.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 9.9,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 12.0
+  },
+  {
+   "hasta": 10.7,
+   "clip": "videos/broll/mk-46505.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 11.7,
+   "clip": "videos/broll/mk-42655.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 12.6,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 15.5
+  },
+  {
+   "hasta": 13.6,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 18.0
+  },
+  {
+   "hasta": 14.8,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 20.5
+  },
+  {
+   "hasta": 15.8,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 6.5
+  },
+  {
+   "hasta": 16.9,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 18.0,
+   "clip": "videos/broll/mk-31274.mp4",
+   "desde": 7
+  },
+  {
+   "hasta": 19.2,
+   "clip": "videos/broll/mk-28389.mp4",
+   "desde": 10
+  },
+  {
+   "hasta": 20.0,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 16.5
+  },
+  {
+   "hasta": 21.3,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 22.0
+  },
+  {
+   "hasta": 22.3,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 4.5
+  },
+  {
+   "hasta": 23.3,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 10.5
+  },
+  {
+   "hasta": 24.45,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 21.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 20.6,
+   "a": 21.6,
+   "grande": "LISTA",
+   "cursiva": "comenta",
+   "cursiva_de": 20.75
+  }
+ ]
+}

@@ -382,6 +382,10 @@
     },
     {
      "id": 21326
+    },
+    {
+     "id": 31274,
+     "desde": 7
     }
    ]
   },
@@ -454,6 +458,28 @@
     },
     {
      "id": 46901
+    },
+    {
+     "id": 28389,
+     "desde": 10
+    }
+   ]
+  },
+  "aprender": {
+   "descripcion": "Aprender / cotizar / estrés de empezar (mujeres, sin celulares)",
+   "tomas": [
+    {
+     "id": 25575,
+     "desde": 6
+    },
+    {
+     "id": 46505
+    },
+    {
+     "id": 42655
+    },
+    {
+     "id": 25592
     }
    ]
   }

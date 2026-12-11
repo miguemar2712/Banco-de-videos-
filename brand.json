@@ -65,7 +65,7 @@
     "Si un video nuevo suyo trae las mismas tomas que el video anterior (mismo material grabado), NO repetir esas tomas: usar otras de su colección (p. ej. clip-o, clip-t, clip-f, clip-ag, clip-j).",
     "Las tomas que ella manda en el video nuevo (p. ej. sus cajas de envío) SIEMPRE se usan en ese video, aunque se parezcan a otro anterior. En 'capital/dinero' poner billetes que se vean claros (p. ej. mk-18262 desde 7.2), no detalles de billete muy de cerca.",
     "Las tomas de b-roll deben ir LITERAL con la frase: 'compras ropa' → mujer viendo ropa en tienda (49381); 'clienta' → ropa en rebaja (21326); 'China' → bandera china (13312) o puerto de Shanghái (31011); 'fábrica' → máquina de coser industrial (13948 desde 8); '$1,000' → fajos de billetes (46988). Nada de fábricas con humo, techos de bodegas ni gráficas de bolsa: no combinan.",
-    "Cuando menciona una marca/app (p. ej. Temu), poner su logo encima justo en esa palabra ~1 s: campo 'imagenes' del tomas.json (logo de Temu: assets/temu-logo.png, x=360 y=590 ancho 378). No dejar el logo en tomas donde no la menciona.",
+    "Cuando menciona una marca/app (p. ej. Temu), poner su logo encima justo en esa palabra ~1 s: campo 'imagenes' del tomas.json (logo de Temu: assets/logos/temu.png, x=360 y=590 ancho 378). No dejar el logo en tomas donde no la menciona.",
     "Si hay un logo/imagen encima (p. ej. Temu), subir el título y achicar el mapa: mapa_escala 1.05 y mapa_y 70 (le gustó así)."
   ],
   "nicho": "Importaciones desde China. Usa marketing digital en redes para atraer clientes a su programa de importación (incluye proveedores seguros y confiables).",

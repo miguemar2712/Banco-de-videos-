@@ -1,0 +1,213 @@
+{
+ "voz": "videos/voz-49-voz.m4a",
+ "salida": "out/directo-de-fabrica.mp4",
+ "titulo": [
+  "Directo",
+  "de fábrica"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-49-palabras.json",
+ "claves": [
+  "china",
+  "ganancia",
+  "shein",
+  "barato",
+  "plataforma",
+  "fábrica",
+  "carteras",
+  "accesorios",
+  "blusitas",
+  "faldas",
+  "cajas",
+  "envíos",
+  "tiktok",
+  "marketplace",
+  "viajar",
+  "casa",
+  "importación"
+ ],
+ "reemplazos": {
+  "shine": "Shein"
+ },
+ "tomas": [
+  {
+   "hasta": 1.2,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 2.2,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 3.2,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 4.2,
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 5.0,
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 6.0,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 6.9,
+   "clip": "videos/clip-o-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 7.8,
+   "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
+   "desde": 0
+  },
+  {
+   "hasta": 8.8,
+   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
+   "desde": 0
+  },
+  {
+   "hasta": 10.2,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 26.0
+  },
+  {
+   "hasta": 11.3,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 12.4,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 2.3
+  },
+  {
+   "hasta": 13.6,
+   "clip": "videos/clip-h-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 14.6,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 15.4,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 16.6,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 30.0
+  },
+  {
+   "hasta": 17.4,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 18.3,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 22.0
+  },
+  {
+   "hasta": 19.4,
+   "clip": "videos/broll/mk-7031.mp4",
+   "desde": 7
+  },
+  {
+   "hasta": 20.5,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 2.3
+  },
+  {
+   "hasta": 21.5,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 21.5
+  },
+  {
+   "hasta": 23.1,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 14.5
+  }
+ ],
+ "textos": [
+  {
+   "de": 1.1,
+   "a": 2.2,
+   "grande": "$250",
+   "cursiva": "dólares",
+   "cursiva_de": 1.22,
+   "y": 1050
+  },
+  {
+   "de": 2.8,
+   "a": 4.1,
+   "grande": "+$500",
+   "cursiva": "de ganancia",
+   "cursiva_de": 2.92,
+   "y": 1050
+  },
+  {
+   "de": 9.2,
+   "a": 10.3,
+   "grande": "$15",
+   "cursiva": "carteras",
+   "cursiva_de": 9.32,
+   "y": 1050
+  },
+  {
+   "de": 10.8,
+   "a": 11.4,
+   "grande": "$5",
+   "cursiva": "accesorios",
+   "cursiva_de": 10.92,
+   "y": 1050
+  },
+  {
+   "de": 11.9,
+   "a": 12.6,
+   "grande": "$7",
+   "cursiva": "blusitas",
+   "cursiva_de": 12.02,
+   "y": 1050
+  },
+  {
+   "de": 13.0,
+   "a": 13.7,
+   "grande": "$4",
+   "cursiva": "faldas",
+   "cursiva_de": 13.12,
+   "y": 1050
+  },
+  {
+   "de": 20.7,
+   "a": 22.0,
+   "grande": "IMPORTACIÓN",
+   "cursiva": "comenta",
+   "cursiva_de": 20.82,
+   "y": 1050
+  }
+ ],
+ "mapa_escala": 1.05,
+ "mapa_y": 70,
+ "imagenes": [
+  {
+   "de": 16.6,
+   "a": 17.35,
+   "img": "assets/logos/marketplace-icono.png",
+   "ancho": 400,
+   "y": 600
+  }
+ ]
+}

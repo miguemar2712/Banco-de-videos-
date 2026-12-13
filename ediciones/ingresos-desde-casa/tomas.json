@@ -1,0 +1,201 @@
+{
+ "voz": "videos/voz-47-voz.m4a",
+ "salida": "out/ingresos-desde-casa.mp4",
+ "titulo": [
+  "Ingresos",
+  "desde casa"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-47-palabras.json",
+ "claves": [
+  "ingresos",
+  "casa",
+  "china",
+  "foto",
+  "producto",
+  "abierto",
+  "marketplace",
+  "título",
+  "precio",
+  "atención",
+  "descripción",
+  "privado",
+  "grupos",
+  "mensajes",
+  "ventas",
+  "clientes",
+  "vistas",
+  "extras",
+  "info"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 0.9,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 0.0
+  },
+  {
+   "hasta": 1.9,
+   "clip": "videos/broll/mk-4956.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 2.7,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 3.4,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 12.3
+  },
+  {
+   "hasta": 4.5,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 6.5
+  },
+  {
+   "hasta": 6.2,
+   "clip": "videos/broll/mk-44119.mp4",
+   "desde": 4.5
+  },
+  {
+   "hasta": 7.2,
+   "clip": "videos/clip-j-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 8.6,
+   "clip": "videos/broll/mk-42662.mp4",
+   "desde": 0
+  },
+  {
+   "hasta": 9.6,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 10.4,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 11.3,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 12.3,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 16.0
+  },
+  {
+   "hasta": 13.3,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 19.0
+  },
+  {
+   "hasta": 14.6,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 10.5
+  },
+  {
+   "hasta": 15.6,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 21.0
+  },
+  {
+   "hasta": 16.4,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 1.5
+  },
+  {
+   "hasta": 17.4,
+   "clip": "videos/broll/mk-11655.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 18.6,
+   "clip": "videos/broll/mk-23889.mp4",
+   "desde": 9.5
+  },
+  {
+   "hasta": 19.4,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 17.5
+  },
+  {
+   "hasta": 20.4,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 21.2,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 22.2,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 22.95,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 8.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 3.85,
+   "a": 4.5,
+   "grande": "30",
+   "cursiva": "segundos",
+   "cursiva_de": 4.0,
+   "y": 1080
+  },
+  {
+   "de": 4.6,
+   "a": 6.2,
+   "grande": "PRIMERO",
+   "cursiva": "buena foto",
+   "cursiva_de": 4.75,
+   "y": 1080
+  },
+  {
+   "de": 7.5,
+   "a": 8.9,
+   "grande": "SEGUNDO",
+   "cursiva": "Marketplace",
+   "cursiva_de": 7.65,
+   "y": 1080
+  },
+  {
+   "de": 21.15,
+   "a": 22.2,
+   "grande": "CHINA",
+   "cursiva": "comenta",
+   "cursiva_de": 21.3,
+   "y": 1080
+  }
+ ],
+ "ocultar_subs": [
+  [
+   3.5,
+   4.5
+  ],
+  [
+   4.4,
+   6.2
+  ],
+  [
+   7.3,
+   8.9
+  ],
+  [
+   20.6,
+   22.2
+  ]
+ ]
+}

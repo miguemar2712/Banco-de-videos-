@@ -214,7 +214,7 @@ def hacer_ass(plan, total, parte='todo'):
                 pal.append(dict(t=p.upper(), a=w['start'], b=w['end'], clave=base.lower() in claves,
                                 fin=(i == len(nuevo.split()) - 1) and w['text'].strip()[-1:] in '.,?!'))
         if plan['subtitulos'] == 'cartel':
-            return out + ass_cartel(grupos_cartel(pal), plan.get('subs_y', 1250))
+            return out + recortar_subs(ass_cartel(grupos_cartel(pal), plan.get('subs_y', 1250)), tapados)
         grupos, g = [], []
         for w in pal:
             if g and (len(g) >= 3 or w['a'] - g[-1]['b'] > .3 or g[-1]['fin'] or w['clave'] != g[-1]['clave']):
@@ -235,6 +235,31 @@ def hacer_ass(plan, total, parte='todo'):
                 pop = f"{al}\\fs{tam}\\fscx125\\fscy125\\t(0,90,\\fscx100\\fscy100)"
                 out += doble(2, w['a'], fin, 'Sub', x, y, w['t'], pop, sombra=(5, 7), blur=6)
     return out
+
+
+def _t(x):
+    h, m, r = x.split(':'); return int(h) * 3600 + int(m) * 60 + float(r)
+
+
+def _f(t):
+    return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+
+
+def recortar_subs(txt, tapados):
+    """Corta los subtítulos que seguirían en pantalla cuando entra un texto grande (no se encimen)."""
+    out = []
+    for l in txt.splitlines(True):
+        if l.startswith('Dialogue:'):
+            c = l.split(',', 3)
+            a, b = _t(c[1]), _t(c[2])
+            for x, y in tapados:
+                if a < x < b:
+                    b = x
+            if b - a < .05:
+                continue
+            c[2] = _f(b); l = ','.join(c)
+        out.append(l)
+    return ''.join(out)
 
 
 def main():

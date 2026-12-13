@@ -208,6 +208,13 @@
    "img": "assets/logos/marketplace-icono.png",
    "ancho": 400,
    "y": 600
+  },
+  {
+   "de": 4.85,
+   "a": 5.9,
+   "img": "assets/logos/shein-icono.png",
+   "ancho": 620,
+   "y": 640
   }
  ]
 }

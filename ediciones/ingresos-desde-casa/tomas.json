@@ -194,8 +194,38 @@
    8.9
   ],
   [
+   15.0,
+   16.5
+  ],
+  [
    20.6,
    22.2
   ]
+ ],
+ "mapa_escala": 1.05,
+ "mapa_y": 70,
+ "subs_y": 1490,
+ "imagenes": [
+  {
+   "de": 8.25,
+   "a": 9.4,
+   "img": "assets/logos/marketplace-icono.png",
+   "ancho": 400,
+   "y": 600
+  },
+  {
+   "de": 9.4,
+   "a": 13.4,
+   "img": "assets/marketplace/publicacion-bolsa.png",
+   "ancho": 900,
+   "y": 590
+  },
+  {
+   "de": 15.0,
+   "a": 16.5,
+   "img": "assets/marketplace/mensajes-bolsa.png",
+   "ancho": 680,
+   "y": 590
+  }
  ]
 }

@@ -69,7 +69,8 @@
     "Si hay un logo/imagen encima (p. ej. Temu), subir el título y achicar el mapa: mapa_escala 1.05 y mapa_y 70 (le gustó así).",
     "Imágenes que ella manda (logo Marketplace, publicación y mensajes de ejemplo) van encima con 'imagenes' justo cuando lo dice: logo assets/logos/marketplace-icono.png (ancho 400, y 600) en 'Marketplace'; publicación assets/marketplace/publicacion-bolsa.png (ancho 900, y 590) en 'título/precio/descripción/privado'; mensajes assets/marketplace/mensajes-bolsa.png (ancho 680, y 590) en 'recibir mensajes'. Con eso: mapa_escala 1.05, mapa_y 70, subs_y 1490. Sus propias capturas de mensajes SÍ se pueden usar (lo que no le gusta son los celulares animados de chat).",
     "Cuando diga fábrica / fabricantes / proveedores de bolsas: usar SUS fotos de fábrica de bolsas como tomas (~1–1,5 s, con acercamiento lento): assets/fabrica-bolsas/costureras-bolsas.png (costureras haciendo bolsas) y assets/fabrica-bolsas/empacando-bolsas-mono.png (empacando bolsas negras con moño rojo). Van antes que cualquier b-roll de fábrica de Mixkit.",
-    "Si manda SOLO audio: armar con su colección (sets Alo: clip-p, clip-ae-limpio 0-10, clip-ap, clip-q, clip-h sin la caja Prada 6-12, clip-e-limpio). Evitar clip-b-limpio y clip-ae-limpio 11-19 (se ve la mancha del delogo)."
+    "Si manda SOLO audio: armar con su colección (sets Alo: clip-p, clip-ae-limpio 0-10, clip-ap, clip-q, clip-h sin la caja Prada 6-12, clip-e-limpio). Evitar clip-b-limpio y clip-ae-limpio 11-19 (se ve la mancha del delogo).",
+    "Logo de eBay cuando dice 'eBay': assets/logos/ebay-icono.png (ancho 600, y 660, ~0,8 s)."
   ],
   "nicho": "Importaciones desde China. Usa marketing digital en redes para atraer clientes a su programa de importación (incluye proveedores seguros y confiables).",
   "objetivo": "Vender su programa de importación: cada video debe generar confianza y cerrar con CTA hacia el programa.",

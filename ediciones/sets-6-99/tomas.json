@@ -277,6 +277,13 @@
    "img": "assets/logos/marketplace-icono.png",
    "ancho": 400,
    "y": 600
+  },
+  {
+   "de": 21.1,
+   "a": 21.95,
+   "img": "assets/logos/ebay-icono.png",
+   "ancho": 600,
+   "y": 660
   }
  ]
 }

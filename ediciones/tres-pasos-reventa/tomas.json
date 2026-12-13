@@ -1,0 +1,273 @@
+{
+ "voz": "videos/voz-50-voz.m4a",
+ "salida": "out/tres-pasos-reventa.mp4",
+ "titulo": [
+  "3 pasos",
+  "para revender"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-50-palabras.json",
+ "claves": [
+  "embilletarte",
+  "reventa",
+  "fácil",
+  "producto",
+  "perfumes",
+  "carteras",
+  "deportiva",
+  "dinero",
+  "proveedor",
+  "calidad",
+  "seguimiento",
+  "confiable",
+  "mayoreo",
+  "china",
+  "negocio",
+  "contactos",
+  "pedido",
+  "casa",
+  "fotos",
+  "marketplace",
+  "conocidos",
+  "confiables",
+  "empezar"
+ ],
+ "reemplazos": {
+  "envilletarte": "embilletarte"
+ },
+ "tomas": [
+  {
+   "hasta": 1.2,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 7.2
+  },
+  {
+   "hasta": 2.0,
+   "clip": "videos/broll/mk-23725.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 3.0,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 13.5
+  },
+  {
+   "hasta": 4.0,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 4.8,
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 10.2
+  },
+  {
+   "hasta": 5.9,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 2.5
+  },
+  {
+   "hasta": 6.4,
+   "clip": "videos/clip-g-limpio.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 6.9,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 24
+  },
+  {
+   "hasta": 7.6,
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 12
+  },
+  {
+   "hasta": 8.4,
+   "clip": "videos/broll/mk-51185.mp4",
+   "desde": 3
+  },
+  {
+   "hasta": 9.4,
+   "clip": "videos/clip-aj-limpio.mp4",
+   "desde": 25
+  },
+  {
+   "hasta": 10.2,
+   "clip": "videos/broll/mk-23738.mp4",
+   "desde": 3
+  },
+  {
+   "hasta": 11.1,
+   "clip": "videos/clip-l-1080.mp4",
+   "desde": 14
+  },
+  {
+   "hasta": 12.0,
+   "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
+   "desde": 0
+  },
+  {
+   "hasta": 12.6,
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 13
+  },
+  {
+   "hasta": 13.6,
+   "clip": "videos/clip-j-1080.mp4",
+   "desde": 8
+  },
+  {
+   "hasta": 14.6,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 33.4
+  },
+  {
+   "hasta": 15.9,
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 17.0,
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 5
+  },
+  {
+   "hasta": 18.4,
+   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
+   "desde": 0
+  },
+  {
+   "hasta": 19.0,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 20.2,
+   "clip": "videos/clip-ab-1080.mp4",
+   "desde": 6.2
+  },
+  {
+   "hasta": 21.4,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 19.5
+  },
+  {
+   "hasta": 22.4,
+   "clip": "videos/clip-a-1080.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 23.5,
+   "clip": "videos/clip-k-limpio.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 24.3,
+   "clip": "videos/broll/mk-2374.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 25.2,
+   "clip": "videos/clip-ak-1080.mp4",
+   "desde": 4.2
+  },
+  {
+   "hasta": 26.2,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 27.4,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 8.5
+  },
+  {
+   "hasta": 28.4,
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 29.4,
+   "clip": "videos/clip-l-1080.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 30.2,
+   "clip": "videos/broll/mk-23725.mp4",
+   "desde": 10
+  },
+  {
+   "hasta": 31.2,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 26
+  },
+  {
+   "hasta": 32.3,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 14
+  },
+  {
+   "hasta": 33.3,
+   "clip": "videos/clip-ab-1080.mp4",
+   "desde": 17
+  },
+  {
+   "hasta": 34.11,
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 1
+  }
+ ],
+ "textos": [
+  {
+   "de": 4.0,
+   "a": 4.8,
+   "grande": "PASO 1",
+   "cursiva": "el producto",
+   "cursiva_de": 4.12,
+   "y": 1050
+  },
+  {
+   "de": 10.2,
+   "a": 11.1,
+   "grande": "PASO 2",
+   "cursiva": "el proveedor",
+   "cursiva_de": 10.32,
+   "y": 1050
+  },
+  {
+   "de": 19.0,
+   "a": 20.2,
+   "grande": "NEGOCIO",
+   "cursiva": "comenta",
+   "cursiva_de": 19.12,
+   "y": 1050
+  },
+  {
+   "de": 21.4,
+   "a": 22.4,
+   "grande": "PASO 3",
+   "cursiva": "tu pedido",
+   "cursiva_de": 21.52,
+   "y": 1050
+  },
+  {
+   "de": 32.3,
+   "a": 33.4,
+   "grande": "NEGOCIO",
+   "cursiva": "comenta",
+   "cursiva_de": 32.42,
+   "y": 1050
+  }
+ ],
+ "mapa_escala": 1.05,
+ "mapa_y": 70,
+ "imagenes": [
+  {
+   "de": 25.2,
+   "a": 26.15,
+   "img": "assets/logos/marketplace-icono.png",
+   "ancho": 400,
+   "y": 600
+  }
+ ]
+}

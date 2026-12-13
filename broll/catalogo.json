@@ -323,6 +323,12 @@
     },
     {
      "id": 47016
+    },
+    {
+     "id": 23725
+    },
+    {
+     "id": 23738
     }
    ]
   },
@@ -519,6 +525,22 @@
     },
     {
      "id": 25592
+    }
+   ]
+  },
+  "belleza": {
+   "descripcion": "Skin care / cremas (mujer)",
+   "tomas": [
+    {
+     "id": 51185
+    }
+   ]
+  },
+  "fotos": {
+   "descripcion": "Cámara / tomar fotos",
+   "tomas": [
+    {
+     "id": 2374
     }
    ]
   }

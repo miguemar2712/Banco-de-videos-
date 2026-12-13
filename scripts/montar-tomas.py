@@ -285,6 +285,13 @@ def main():
         clip = os.path.join(RAIZ, clip) if not os.path.isabs(clip) else clip
         desde = desde or 0.0
         rec = 0.5 if rec is None else rec
+        if clip.lower().endswith(('.png', '.jpg', '.jpeg')):   # foto fija (p. ej. assets/fabrica-bolsas): acercamiento lento
+            n = max(1, round(dur * 30))
+            entradas += ['-loop', '1', '-framerate', '30', '-t', f'{dur:.3f}', '-i', clip]
+            partes.append(f"[{k}:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
+                          f"zoompan=z='1+0.06*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=30,"
+                          f"trim=duration={dur:.3f},setpts=PTS-STARTPTS,setsar=1[s{k}]")
+            continue
         w, h, d = info(clip)
         if desde + dur > d:   # si el clip es corto, se ralentiza un poco para llenar
             vel = max(.5, (d - desde) / dur)

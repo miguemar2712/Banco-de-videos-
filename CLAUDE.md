@@ -88,3 +88,6 @@ Banco de Motion Graphics **Level Up** · creado por **José Sibú**.
 - **Logos de marcas/apps que menciona** en `assets/logos/` (ya está `temu.png`). Cuando diga la marca, ponlo encima ~1 s con el campo
   `"imagenes"`: `{"de": 1.0, "a": 2.0, "img": "assets/logos/temu.png", "ancho": 378, "x": 360, "y": 590}` y usa
   `"mapa_escala": 1.05, "mapa_y": 70` para que el título no lo tape (modelo: `ediciones/temu-vs-china-v2/tomas.json`).
+- **Fábrica de bolsas (sus fotos):** cuando diga fábrica / fabricantes / proveedores de bolsas, usa como toma
+  `assets/fabrica-bolsas/costureras-bolsas.png` y `assets/fabrica-bolsas/empacando-bolsas-mono.png` (en `"tomas"` se pone la
+  ruta de la imagen como `"clip"`; `montar-tomas.py` le hace un acercamiento lento). Van antes que el b-roll de fábrica de Mixkit.

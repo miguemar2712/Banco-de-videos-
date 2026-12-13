@@ -1,0 +1,282 @@
+{
+ "voz": "videos/voz-48-voz.m4a",
+ "salida": "out/sets-6-99.mp4",
+ "titulo": [
+  "Importa con",
+  "$250"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-48-palabras.json",
+ "claves": [
+  "importar",
+  "conjuntos",
+  "deportivos",
+  "envío",
+  "unidos",
+  "vender",
+  "ventas",
+  "inversión",
+  "ganancia",
+  "semana",
+  "marketplace",
+  "ebay",
+  "comunidad",
+  "negocio",
+  "casa",
+  "experiencia",
+  "china",
+  "productos"
+ ],
+ "reemplazos": {},
+ "tomas": [
+  {
+   "hasta": 1.2,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 2.4,
+   "clip": "videos/broll/mk-30065.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 3.0,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 3.9,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 4.7,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 4.5
+  },
+  {
+   "hasta": 5.6,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 21.5
+  },
+  {
+   "hasta": 6.4,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 7.6
+  },
+  {
+   "hasta": 7.2,
+   "clip": "videos/clip-h-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 8.1,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 8.9,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 8.5
+  },
+  {
+   "hasta": 9.4,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 10.3,
+   "clip": "videos/broll/mk-40711.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 11.0,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 11.9,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 10.0
+  },
+  {
+   "hasta": 12.6,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 12.5
+  },
+  {
+   "hasta": 13.5,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 18.0
+  },
+  {
+   "hasta": 14.3,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 4.6
+  },
+  {
+   "hasta": 15.3,
+   "clip": "videos/clip-h-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 16.1,
+   "clip": "videos/clip-e-limpio.mp4",
+   "desde": 6.5
+  },
+  {
+   "hasta": 16.9,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 23.0
+  },
+  {
+   "hasta": 17.7,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 14.5
+  },
+  {
+   "hasta": 18.6,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 11.5
+  },
+  {
+   "hasta": 19.5,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 16.5
+  },
+  {
+   "hasta": 20.2,
+   "clip": "videos/clip-h-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 21.1,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 14.5
+  },
+  {
+   "hasta": 22.0,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 6.5
+  },
+  {
+   "hasta": 22.9,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 2.5
+  },
+  {
+   "hasta": 23.7,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 5.5
+  },
+  {
+   "hasta": 24.6,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 9.5
+  },
+  {
+   "hasta": 25.5,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 19.5
+  },
+  {
+   "hasta": 26.3,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 2.5
+  },
+  {
+   "hasta": 27.6,
+   "clip": "videos/broll/mk-30065.mp4",
+   "desde": 4
+  },
+  {
+   "hasta": 28.5,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 29.0,
+   "clip": "videos/clip-h-1080.mp4",
+   "desde": 8.5
+  },
+  {
+   "hasta": 30.1,
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 17.5
+  },
+  {
+   "hasta": 31.35,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 9.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 0.0,
+   "a": 1.2,
+   "grande": "$250",
+   "cursiva": "dólares",
+   "cursiva_de": 0.15,
+   "y": 1050
+  },
+  {
+   "de": 4.7,
+   "a": 6.4,
+   "grande": "$6.99",
+   "cursiva": "dólares",
+   "cursiva_de": 4.85,
+   "y": 1050
+  },
+  {
+   "de": 8.0,
+   "a": 8.9,
+   "grande": "$8",
+   "cursiva": "con envío",
+   "cursiva_de": 8.15,
+   "y": 1050
+  },
+  {
+   "de": 10.8,
+   "a": 11.9,
+   "grande": "$25",
+   "cursiva": "cada uno",
+   "cursiva_de": 10.95,
+   "y": 1050
+  },
+  {
+   "de": 12.5,
+   "a": 14.3,
+   "grande": "$775",
+   "cursiva": "en ventas",
+   "cursiva_de": 12.65,
+   "y": 1050
+  },
+  {
+   "de": 16.1,
+   "a": 17.7,
+   "grande": "+$525",
+   "cursiva": "de ganancia",
+   "cursiva_de": 16.25,
+   "y": 1050
+  },
+  {
+   "de": 29.0,
+   "a": 30.1,
+   "grande": "NEGOCIO",
+   "cursiva": "comenta",
+   "cursiva_de": 29.15,
+   "y": 1050
+  }
+ ],
+ "mapa_escala": 1.05,
+ "mapa_y": 70,
+ "imagenes": [
+  {
+   "de": 20.3,
+   "a": 21.1,
+   "img": "assets/logos/marketplace-icono.png",
+   "ancho": 400,
+   "y": 600
+  }
+ ]
+}

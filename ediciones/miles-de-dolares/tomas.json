@@ -1,0 +1,84 @@
+{
+ "voz": "videos/voz-51-voz.m4a",
+ "salida": "out/miles-de-dolares.mp4",
+ "titulo": [
+  "Importar",
+  "desde China"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-51-palabras.json",
+ "claves": [
+  "pensando",
+  "china",
+  "miles",
+  "dólares",
+  "comprando",
+  "directo",
+  "proveedores",
+  "revendiendo",
+  "ciudad",
+  "enseño",
+  "cero",
+  "información"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.8,
+   "clip": "videos/clip-au-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 2.7,
+   "clip": "videos/broll/mk-20806.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 4.0,
+   "clip": "videos/broll/mk-23168.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 5.4,
+   "clip": "videos/clip-au-1080.mp4",
+   "desde": 1.6
+  },
+  {
+   "hasta": 6.3,
+   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
+   "desde": 0
+  },
+  {
+   "hasta": 7.6,
+   "clip": "videos/clip-au-1080.mp4",
+   "desde": 3.4
+  },
+  {
+   "hasta": 9.6,
+   "clip": "videos/clip-au-1080.mp4",
+   "desde": 5.2
+  },
+  {
+   "hasta": 11.37,
+   "clip": "videos/clip-au-1080.mp4",
+   "desde": 8.6
+  }
+ ],
+ "textos": [
+  {
+   "de": 2.8,
+   "a": 4.0,
+   "grande": "MILES",
+   "cursiva": "de dólares",
+   "cursiva_de": 2.92,
+   "y": 1050
+  },
+  {
+   "de": 9.9,
+   "a": 11.3,
+   "grande": "CHINA",
+   "cursiva": "comenta",
+   "cursiva_de": 10.02,
+   "y": 1050
+  }
+ ]
+}

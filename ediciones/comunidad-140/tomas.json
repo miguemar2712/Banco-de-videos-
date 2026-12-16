@@ -1,0 +1,227 @@
+{
+ "voz": "videos/voz-52-voz.m4a",
+ "salida": "out/comunidad-140.mp4",
+ "titulo": [
+  "Mi comunidad",
+  "de importadoras"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-52-palabras.json",
+ "claves": [
+  "importaciones",
+  "proveedor",
+  "tiempo",
+  "dinero",
+  "calidad",
+  "confianza",
+  "ahorro",
+  "comunidad",
+  "seguros",
+  "aprobados",
+  "140",
+  "importación",
+  "erika",
+  "gabriela",
+  "gisela",
+  "catherine",
+  "resultados",
+  "chicas",
+  "redes",
+  "emprendedoras",
+  "negocios",
+  "humo",
+  "valor",
+  "programa",
+  "importar",
+  "probar",
+  "mujeres",
+  "tranquilas",
+  "familias",
+  "empezar",
+  "whatsapp",
+  "perfil"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.9,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 3.1,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 2.6
+  },
+  {
+   "hasta": 4.4,
+   "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
+   "desde": 0
+  },
+  {
+   "hasta": 5.9,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 7.3,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 8.4,
+   "clip": "videos/broll/mk-18303.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 9.9,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 15.3
+  },
+  {
+   "hasta": 11.1,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 12.0
+  },
+  {
+   "hasta": 12.3,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 13.4,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 18.0
+  },
+  {
+   "hasta": 15.2,
+   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
+   "desde": 0
+  },
+  {
+   "hasta": 16.9,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 18.5,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 37.0
+  },
+  {
+   "hasta": 20.5,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 38.6
+  },
+  {
+   "hasta": 23.9,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 21.0
+  },
+  {
+   "hasta": 26.0,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 24.2
+  },
+  {
+   "hasta": 28.2,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 26.0
+  },
+  {
+   "hasta": 31.1,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 28.6
+  },
+  {
+   "hasta": 33.0,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 32.4
+  },
+  {
+   "hasta": 35.8,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 34.4
+  },
+  {
+   "hasta": 37.7,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 39.0
+  },
+  {
+   "hasta": 40.2,
+   "clip": "videos/broll/mk-42664.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 42.4,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 41.0
+  },
+  {
+   "hasta": 45.4,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 43.5
+  },
+  {
+   "hasta": 46.4,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 47.5
+  },
+  {
+   "hasta": 49.0,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 49.2
+  },
+  {
+   "hasta": 51.4,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 53.0,
+   "clip": "videos/broll/mk-4874.mp4",
+   "desde": 2
+  },
+  {
+   "hasta": 55.3,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 9.5
+  },
+  {
+   "hasta": 56.3,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 58.25,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 56.45
+  }
+ ],
+ "textos": [
+  {
+   "de": 17.9,
+   "a": 19.4,
+   "grande": "+140",
+   "cursiva": "personas",
+   "cursiva_de": 18.02,
+   "y": 1050
+  },
+  {
+   "de": 36.4,
+   "a": 37.7,
+   "grande": "+140",
+   "cursiva": "chicas",
+   "cursiva_de": 36.52,
+   "y": 1050
+  },
+  {
+   "de": 55.4,
+   "a": 57.2,
+   "grande": "WHATSAPP",
+   "cursiva": "escríbeme",
+   "cursiva_de": 55.52,
+   "y": 1050
+  }
+ ]
+}

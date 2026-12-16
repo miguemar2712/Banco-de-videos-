@@ -44,13 +44,13 @@
  "tomas": [
   {
    "hasta": 1.9,
-   "clip": "videos/clip-av-1080.mp4",
+   "clip": "videos/clip-ab-1080.mp4",
    "desde": 0.2
   },
   {
    "hasta": 3.1,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 2.6
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 7.0
   },
   {
    "hasta": 4.4,
@@ -59,13 +59,13 @@
   },
   {
    "hasta": 5.9,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 6.0
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 0.3
   },
   {
    "hasta": 7.3,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 9.0
+   "clip": "videos/clip-s-1080.mp4",
+   "desde": 13.0
   },
   {
    "hasta": 8.4,
@@ -74,18 +74,18 @@
   },
   {
    "hasta": 9.9,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 15.3
+   "clip": "videos/clip-j-1080.mp4",
+   "desde": 14.0
   },
   {
    "hasta": 11.1,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 12.0
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 19.0
   },
   {
    "hasta": 12.3,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 4.0
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 17.0
   },
   {
    "hasta": 13.4,
@@ -99,8 +99,8 @@
   },
   {
    "hasta": 16.9,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 20.0
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 18.0
   },
   {
    "hasta": 18.5,
@@ -109,8 +109,8 @@
   },
   {
    "hasta": 20.5,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 38.6
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 4.0
   },
   {
    "hasta": 23.9,
@@ -128,9 +128,14 @@
    "desde": 26.0
   },
   {
-   "hasta": 31.1,
+   "hasta": 30.5,
    "clip": "videos/clip-av-1080.mp4",
    "desde": 28.6
+  },
+  {
+   "hasta": 31.1,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 13.5
   },
   {
    "hasta": 33.0,
@@ -144,8 +149,8 @@
   },
   {
    "hasta": 37.7,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 39.0
+   "clip": "videos/clip-ab-1080.mp4",
+   "desde": 12.0
   },
   {
    "hasta": 40.2,
@@ -154,28 +159,28 @@
   },
   {
    "hasta": 42.4,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 41.0
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 5.0
   },
   {
    "hasta": 45.4,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 43.5
+   "clip": "videos/clip-l-1080.mp4",
+   "desde": 4.0
   },
   {
    "hasta": 46.4,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 47.5
+   "clip": "videos/clip-ak-1080.mp4",
+   "desde": 0.5
   },
   {
    "hasta": 49.0,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 49.2
+   "clip": "videos/clip-an-1080.mp4",
+   "desde": 4.2
   },
   {
    "hasta": 51.4,
-   "clip": "videos/clip-at-1080.mp4",
-   "desde": 13.0
+   "clip": "videos/clip-am-1080.mp4",
+   "desde": 4.5
   },
   {
    "hasta": 53.0,
@@ -184,18 +189,18 @@
   },
   {
    "hasta": 55.3,
-   "clip": "videos/clip-ap-1080.mp4",
-   "desde": 9.5
+   "clip": "videos/clip-as-1080.mp4",
+   "desde": 2.5
   },
   {
    "hasta": 56.3,
-   "clip": "videos/clip-ap-1080.mp4",
-   "desde": 13.0
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 16.0
   },
   {
    "hasta": 58.25,
-   "clip": "videos/clip-av-1080.mp4",
-   "desde": 56.45
+   "clip": "videos/clip-p-1080.mp4",
+   "desde": 21.0
   }
  ],
  "textos": [

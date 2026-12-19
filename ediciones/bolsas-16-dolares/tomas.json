@@ -1,0 +1,183 @@
+{
+ "voz": "videos/voz-53-voz.m4a",
+ "salida": "out/bolsas-16-dolares.mp4",
+ "titulo": [
+  "Bolsas",
+  "desde $16"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-53-palabras.json",
+ "claves": [
+  "bolsas",
+  "16",
+  "calidad",
+  "proveedores",
+  "china",
+  "escuchas",
+  "comenzar",
+  "capital",
+  "miles",
+  "comunidad",
+  "importar",
+  "probados",
+  "mercancía",
+  "puerta",
+  "casa",
+  "ddp",
+  "unidos",
+  "100",
+  "rubros",
+  "información"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.3,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 2.3,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 3.9,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 4.7,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 5.25,
+   "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
+   "desde": 0
+  },
+  {
+   "hasta": 5.8,
+   "clip": "videos/broll/mk-31027.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 6.9,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 8.6,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 10.0
+  },
+  {
+   "hasta": 9.7,
+   "clip": "videos/broll/mk-18302.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 11.4,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 12.0
+  },
+  {
+   "hasta": 12.9,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 17.9
+  },
+  {
+   "hasta": 14.4,
+   "clip": "videos/broll/mk-31027.mp4",
+   "desde": 4
+  },
+  {
+   "hasta": 15.4,
+   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
+   "desde": 0
+  },
+  {
+   "hasta": 16.5,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 14.5
+  },
+  {
+   "hasta": 18.0,
+   "clip": "videos/clip-a-1080.mp4",
+   "desde": 0.4
+  },
+  {
+   "hasta": 18.9,
+   "clip": "videos/clip-k-limpio.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 20.9,
+   "clip": "videos/broll/mk-17999.mp4",
+   "desde": 0.8
+  },
+  {
+   "hasta": 22.3,
+   "clip": "videos/broll/mk-42112.mp4",
+   "desde": 1
+  },
+  {
+   "hasta": 24.0,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 17.5
+  },
+  {
+   "hasta": 25.0,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 20.3
+  },
+  {
+   "hasta": 26.4,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 21.3
+  },
+  {
+   "hasta": 28.0,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 23.5
+  },
+  {
+   "hasta": 29.0,
+   "clip": "videos/clip-aw-1080.mp4",
+   "desde": 26.8
+  }
+ ],
+ "textos": [
+  {
+   "de": 2.3,
+   "a": 3.8,
+   "grande": "$16",
+   "cursiva": "dólares",
+   "cursiva_de": 2.42,
+   "y": 1050
+  },
+  {
+   "de": 18.9,
+   "a": 20.8,
+   "grande": "DDP",
+   "cursiva": "envíos",
+   "cursiva_de": 19.02,
+   "y": 1050
+  },
+  {
+   "de": 23.7,
+   "a": 25.0,
+   "grande": "+100",
+   "cursiva": "proveedores",
+   "cursiva_de": 23.82,
+   "y": 1050
+  },
+  {
+   "de": 26.4,
+   "a": 27.9,
+   "grande": "PROVEEDORES",
+   "cursiva": "comenta",
+   "cursiva_de": 26.52,
+   "y": 1050
+  }
+ ]
+}

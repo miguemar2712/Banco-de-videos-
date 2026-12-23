@@ -90,4 +90,4 @@ Banco de Motion Graphics **Level Up** · creado por **José Sibú**.
   `"mapa_escala": 1.05, "mapa_y": 70` para que el título no lo tape (modelo: `ediciones/temu-vs-china-v2/tomas.json`).
 - **Fábrica de bolsas (sus fotos):** cuando diga fábrica / fabricantes / proveedores de bolsas, usa como toma
   `assets/fabrica-bolsas/costureras-bolsas.png` y `assets/fabrica-bolsas/empacando-bolsas-mono.png` (en `"tomas"` se pone la
-  ruta de la imagen como `"clip"`; `montar-tomas.py` le hace un acercamiento lento). Van antes que el b-roll de fábrica de Mixkit.
+  ruta de la imagen como `"clip"`; `montar-tomas.py` le hace un acercamiento lento). Van antes que el b-roll de fábrica de Mixkit, pero **no en todos los videos**: alterna con clips de costura de bolsas/carteras (mk-14950, mk-14949) u otros nuevos.

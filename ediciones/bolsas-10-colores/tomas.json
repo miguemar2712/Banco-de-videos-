@@ -1,0 +1,164 @@
+{
+ "voz": "videos/voz-54-voz.m4a",
+ "salida": "out/bolsas-10-colores.mp4",
+ "titulo": [
+  "Bolsas",
+  "a solo $10"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-54-palabras.json",
+ "claves": [
+  "bolsas",
+  "10",
+  "directamente",
+  "proveedores",
+  "chinitos",
+  "colores",
+  "azul",
+  "pastel",
+  "café",
+  "negra",
+  "rosa",
+  "beige",
+  "cadenita",
+  "dorada",
+  "funda",
+  "vender",
+  "80",
+  "90",
+  "casa",
+  "proveedor",
+  "información"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.6,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 2.6,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 3.7,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 3.6
+  },
+  {
+   "hasta": 4.7,
+   "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
+   "desde": 0
+  },
+  {
+   "hasta": 6.0,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 18.0
+  },
+  {
+   "hasta": 7.2,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 8.5
+  },
+  {
+   "hasta": 8.3,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 10.5
+  },
+  {
+   "hasta": 9.4,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 11.9
+  },
+  {
+   "hasta": 11.2,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 12.2,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 13.5,
+   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
+   "desde": 0
+  },
+  {
+   "hasta": 15.2,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 12.8
+  },
+  {
+   "hasta": 16.7,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 15.0
+  },
+  {
+   "hasta": 18.1,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 16.4
+  },
+  {
+   "hasta": 19.5,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 21.0
+  },
+  {
+   "hasta": 21.1,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 22.5
+  },
+  {
+   "hasta": 22.0,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 23.2,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 23.0
+  },
+  {
+   "hasta": 24.6,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 10.5
+  }
+ ],
+ "textos": [
+  {
+   "de": 1.8,
+   "a": 2.9,
+   "grande": "$10",
+   "cursiva": "dólares",
+   "cursiva_de": 1.92,
+   "y": 1050
+  },
+  {
+   "de": 14.5,
+   "a": 15.6,
+   "grande": "$10",
+   "cursiva": "dólares",
+   "cursiva_de": 14.62,
+   "y": 1050
+  },
+  {
+   "de": 17.0,
+   "a": 19.4,
+   "grande": "$80 a $90",
+   "cursiva": "dólares",
+   "cursiva_de": 17.12,
+   "y": 1050
+  },
+  {
+   "de": 22.1,
+   "a": 23.5,
+   "grande": "PROVEEDOR",
+   "cursiva": "comenta",
+   "cursiva_de": 22.22,
+   "y": 1050
+  }
+ ]
+}

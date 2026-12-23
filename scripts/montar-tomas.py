@@ -33,25 +33,6 @@ def sh(cmd):
     return subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
 
 
-MOVS = ('golpe', 'acercar', 'alejar')
-
-
-def movimiento(t, plan, k, dur):
-    """Efecto "movido" por toma (campo "mov" de la toma, o "movido": true en el plan para alternarlos):
-    golpe = entra acercada y se suelta rápido · acercar / alejar = zoom continuo · flash blanco corto al cortar."""
-    mov = t.get('mov') or (MOVS[k % len(MOVS)] if plan.get('movido') else None)
-    if not mov or mov == 'nada':
-        return ''
-    s = f'(n/30)'
-    z = {'golpe': f"(1+0.16*max(0\\,1-{s}/0.22)+0.04*{s}/{dur:.3f})",
-         'acercar': f"(1+0.13*{s}/{dur:.3f})",
-         'alejar': f"(1.13-0.13*{s}/{dur:.3f})"}[mov]
-    f = (f",scale=w='2*trunc(540*{z})':h='2*trunc(960*{z})':eval=frame:flags=bicubic,crop=1080:1920,setsar=1")
-    if plan.get('movido') and t.get('flash', True):
-        f += ",eq=brightness='0.35*max(0\\,1-n/3)':eval=frame"
-    return f
-
-
 def info(p):
     w, h, d = sh(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:format=duration',
                   '-of', 'csv=p=0:s=,', p]).replace('\n', ',').strip(',').split(',')[:3]
@@ -322,7 +303,7 @@ def main():
             enc = f"crop=iw:iw*16/9:0:(ih-oh)*{rec}"
         entradas += ['-i', clip]
         partes.append(f"[{k}:v]trim=start={desde:.3f}:duration={dur * vel:.3f},setpts=(PTS-STARTPTS)/{vel:.3f},"
-                      f"{enc},scale=1080:1920:flags=lanczos,setsar=1,fps=30{movimiento(t, plan, k, dur)}[s{k}]")
+                      f"{enc},scale=1080:1920:flags=lanczos,setsar=1,fps=30[s{k}]")
     nv = len(plan['tomas'])
     total = plan['tomas'][-1]['hasta']
     cadena = ''.join(f'[s{k}]' for k in range(nv)) + f'concat=n={nv}:v=1:a=0,format=yuv420p'

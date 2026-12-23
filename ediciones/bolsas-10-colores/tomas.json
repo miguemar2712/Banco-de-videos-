@@ -32,49 +32,84 @@
  ],
  "tomas": [
   {
-   "hasta": 1.6,
+   "hasta": 0.6,
    "clip": "videos/clip-ax-1080.mp4",
    "desde": 0.2
   },
   {
+   "hasta": 1.6,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 1.4
+  },
+  {
    "hasta": 2.6,
    "clip": "videos/clip-ax-1080.mp4",
-   "desde": 2.0
+   "desde": 2.6
   },
   {
-   "hasta": 3.7,
+   "hasta": 3.5,
    "clip": "videos/clip-ax-1080.mp4",
-   "desde": 3.6
+   "desde": 3.8
   },
   {
-   "hasta": 4.7,
+   "hasta": 4.1,
    "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
    "desde": 0
   },
   {
-   "hasta": 6.0,
+   "hasta": 4.7,
+   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
+   "desde": 0
+  },
+  {
+   "hasta": 5.4,
    "clip": "videos/clip-ax-1080.mp4",
    "desde": 18.0
   },
   {
+   "hasta": 6.0,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 19.0
+  },
+  {
+   "hasta": 6.4,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 19.9
+  },
+  {
    "hasta": 7.2,
    "clip": "videos/clip-ag-1080.mp4",
-   "desde": 8.5
+   "desde": 10.6
+  },
+  {
+   "hasta": 7.7,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 9.3
   },
   {
    "hasta": 8.3,
    "clip": "videos/clip-ag-1080.mp4",
-   "desde": 10.5
+   "desde": 8.3
+  },
+  {
+   "hasta": 8.9,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 11.0
   },
   {
    "hasta": 9.4,
    "clip": "videos/clip-ag-1080.mp4",
-   "desde": 11.9
+   "desde": 12.3
+  },
+  {
+   "hasta": 10.3,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 5.0
   },
   {
    "hasta": 11.2,
    "clip": "videos/clip-ax-1080.mp4",
-   "desde": 5.0
+   "desde": 6.5
   },
   {
    "hasta": 12.2,
@@ -82,49 +117,79 @@
    "desde": 7.0
   },
   {
-   "hasta": 13.5,
-   "clip": "assets/fabrica-bolsas/empacando-bolsas-mono.png",
-   "desde": 0
-  },
-  {
-   "hasta": 15.2,
-   "clip": "videos/clip-ax-1080.mp4",
-   "desde": 12.8
-  },
-  {
-   "hasta": 16.7,
-   "clip": "videos/clip-ax-1080.mp4",
-   "desde": 15.0
-  },
-  {
-   "hasta": 18.1,
-   "clip": "videos/clip-ax-1080.mp4",
-   "desde": 16.4
-  },
-  {
-   "hasta": 19.5,
+   "hasta": 12.9,
    "clip": "videos/clip-ax-1080.mp4",
    "desde": 21.0
   },
   {
-   "hasta": 21.1,
+   "hasta": 13.5,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 0.9
+  },
+  {
+   "hasta": 14.4,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 15.2,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 16.0,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 15.2
+  },
+  {
+   "hasta": 16.7,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 16.0
+  },
+  {
+   "hasta": 17.6,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 17.0
+  },
+  {
+   "hasta": 18.6,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 21.6
+  },
+  {
+   "hasta": 19.5,
    "clip": "videos/clip-ax-1080.mp4",
    "desde": 22.5
   },
   {
-   "hasta": 22.0,
+   "hasta": 20.5,
    "clip": "videos/clip-ax-1080.mp4",
-   "desde": 9.0
+   "desde": 23.4
   },
   {
-   "hasta": 23.2,
+   "hasta": 21.1,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 3.5
+  },
+  {
+   "hasta": 22.0,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 6.3
+  },
+  {
+   "hasta": 23.0,
    "clip": "videos/clip-ax-1080.mp4",
-   "desde": 23.0
+   "desde": 12.0
+  },
+  {
+   "hasta": 23.8,
+   "clip": "videos/clip-ax-1080.mp4",
+   "desde": 7.5
   },
   {
    "hasta": 24.6,
    "clip": "videos/clip-ax-1080.mp4",
-   "desde": 10.5
+   "desde": 9.2
   }
  ],
  "textos": [
@@ -160,5 +225,6 @@
    "cursiva_de": 22.22,
    "y": 1050
   }
- ]
+ ],
+ "movido": true
 }

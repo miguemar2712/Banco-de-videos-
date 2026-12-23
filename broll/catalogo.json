@@ -108,6 +108,12 @@
     },
     {
      "id": 42111
+    },
+    {
+     "id": 28660
+    },
+    {
+     "id": 12442
     }
    ]
   },
@@ -584,6 +590,14 @@
    "tomas": [
     {
      "id": 28889
+    }
+   ]
+  },
+  "pagar": {
+   "descripcion": "Pagar en línea seguro (laptop + tarjeta)",
+   "tomas": [
+    {
+     "id": 28723
     }
    ]
   }

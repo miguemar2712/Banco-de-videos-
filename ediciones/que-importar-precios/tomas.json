@@ -1,0 +1,165 @@
+{
+ "voz": "videos/voz-55-voz.m4a",
+ "salida": "out/que-importar-precios.mp4",
+ "titulo": [
+  "¿Qué importar",
+  "desde China?"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-55-palabras.json",
+ "claves": [
+  "importar",
+  "china",
+  "esto",
+  "12",
+  "50",
+  "11",
+  "60",
+  "14",
+  "proveedores",
+  "rubros",
+  "precios",
+  "escríbeme",
+  "link",
+  "perfil",
+  "cómo"
+ ],
+ "tomas": [
+  {
+   "hasta": 0.9,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 3.5
+  },
+  {
+   "hasta": 1.7,
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 2.6,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 3.6,
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 4.6,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 5.6,
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 6.7,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 7.8,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 13.5
+  },
+  {
+   "hasta": 9.0,
+   "clip": "videos/clip-s-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 9.6,
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 10.4,
+   "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
+   "desde": 0
+  },
+  {
+   "hasta": 11.0,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 11.6,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 12.3,
+   "clip": "videos/clip-ak-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 13.5,
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 14.65,
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 20.0
+  }
+ ],
+ "ocultar_subs": [
+  [
+   2.6,
+   9.0
+  ]
+ ],
+ "imagenes": [
+  {
+   "de": 2.6,
+   "a": 4.6,
+   "img": "ediciones/que-importar-precios/img/ej1-compra.png",
+   "ancho": 520,
+   "x": 20,
+   "y": 960
+  },
+  {
+   "de": 3.7,
+   "a": 4.6,
+   "img": "ediciones/que-importar-precios/img/ej1-venta.png",
+   "ancho": 520,
+   "x": 540,
+   "y": 960
+  },
+  {
+   "de": 4.6,
+   "a": 6.7,
+   "img": "ediciones/que-importar-precios/img/ej2-compra.png",
+   "ancho": 520,
+   "x": 20,
+   "y": 960
+  },
+  {
+   "de": 5.7,
+   "a": 6.7,
+   "img": "ediciones/que-importar-precios/img/ej2-venta.png",
+   "ancho": 520,
+   "x": 540,
+   "y": 960
+  },
+  {
+   "de": 6.7,
+   "a": 9.0,
+   "img": "ediciones/que-importar-precios/img/ej3-compra.png",
+   "ancho": 520,
+   "x": 20,
+   "y": 960
+  },
+  {
+   "de": 7.8,
+   "a": 9.0,
+   "img": "ediciones/que-importar-precios/img/ej3-venta.png",
+   "ancho": 520,
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

@@ -73,7 +73,8 @@
   "Logo de eBay cuando dice 'eBay': assets/logos/ebay-icono.png (ancho 600, y 660, ~0,8 s).",
   "Logo de Shein cuando dice 'Shein' (Whisper lo escribe 'Shine' → reemplazo): assets/logos/shein-icono.png (ancho 620, y 640, ~1 s).",
   "Título + mapa de China más arriba: mapa_y 40 (antes 130) con escala 1.3 — dijo que estaban muy abajo (comunidad-140). Ya es el valor por defecto en montar-tomas.py; con logos encima sigue usando mapa_escala 1.05 / mapa_y 70 o menos.",
-  "NO usar efectos de zoom (golpe/acercar/alejar) ni flash blanco en los cortes: los probó en bolsas-10-colores y dijo que se ven horribles; se borraron del script. Solo cortes limpios."
+  "NO usar efectos de zoom (golpe/acercar/alejar) ni flash blanco en los cortes: los probó en bolsas-10-colores y dijo que se ven horribles; se borraron del script. Solo cortes limpios.",
+  "Ejemplos de producto con precio (que-importar-precios): recortes en assets/ejemplos/ (bolsa negra con cadena, carteras rojo/azul, set blanco con cadena), tarjetas con scripts/tarjetas-precio.py → \"imagenes\" ancho 520, x 20 (lo compras) y x 540 (lo vendes), y 960; ocultar subtítulos mientras se ven. Fondo: tomas de bolsas de su colección."
  ],
  "nicho": "Importaciones desde China. Usa marketing digital en redes para atraer clientes a su programa de importación (incluye proveedores seguros y confiables).",
  "objetivo": "Vender su programa de importación: cada video debe generar confianza y cerrar con CTA hacia el programa.",

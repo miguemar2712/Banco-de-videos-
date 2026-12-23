@@ -1,0 +1,92 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Titulo,Montserrat Black,128,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Sombra,Montserrat Black,128,&H70000000,&H70000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Sub,Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,4,0,0,0,1
+Style: SubSombra,Montserrat ExtraBold,64,&H80000000,&H80000000,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,4,0,0,0,1
+Style: Cartel,Montserrat Black,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: CartelGlow,Montserrat Black,80,&H10000000,&H10000000,&H10000000,&H00000000,0,0,0,0,100,100,0,0,1,13,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:00.70,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}SABÍAS
+Dialogue: 3,0:00:00.34,0:00:00.70,Cartel,,0,0,0,,{\pos(342,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}QUE
+Dialogue: 3,0:00:00.44,0:00:00.70,Cartel,,0,0,0,,{\pos(467,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}PUEDES
+Dialogue: 3,0:00:01.02,0:00:01.38,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}BOLSAS
+Dialogue: 3,0:00:00.70,0:00:01.38,Cartel,,0,0,0,,{\pos(753,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CONSEGUIR
+Dialogue: 3,0:00:01.38,0:00:02.10,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}HERMOSAS
+Dialogue: 3,0:00:01.80,0:00:02.10,Cartel,,0,0,0,,{\pos(239,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}Y
+Dialogue: 3,0:00:01.92,0:00:02.10,Cartel,,0,0,0,,{\pos(293,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DE
+Dialogue: 3,0:00:02.94,0:00:03.44,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CALIDAD
+Dialogue: 3,0:00:02.10,0:00:03.44,Cartel,,0,0,0,,{\pos(782,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EXCELENTE
+Dialogue: 3,0:00:03.22,0:00:03.44,Cartel,,0,0,0,,{\pos(298,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DESDE
+Dialogue: 3,0:00:04.68,0:00:05.06,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs105\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DIRECTAMENTE
+Dialogue: 3,0:00:04.22,0:00:05.06,Cartel,,0,0,0,,{\pos(905,1172)\an6\fs48\fscx118\fscy118\t(0,100,\fscx100\fscy100)}IMPORTANDO
+Dialogue: 3,0:00:05.30,0:00:05.92,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CHINA
+Dialogue: 3,0:00:05.06,0:00:05.92,Cartel,,0,0,0,,{\pos(711,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DESDE
+Dialogue: 3,0:00:06.32,0:00:06.84,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}COMPRARLAS
+Dialogue: 3,0:00:05.92,0:00:06.84,Cartel,,0,0,0,,{\pos(914,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}IMAGÍNATE
+Dialogue: 3,0:00:06.70,0:00:06.84,Cartel,,0,0,0,,{\pos(166,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EN
+Dialogue: 3,0:00:06.84,0:00:07.58,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}12
+Dialogue: 3,0:00:07.10,0:00:07.58,Cartel,,0,0,0,,{\pos(490,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DÓLARES
+Dialogue: 3,0:00:07.36,0:00:07.58,Cartel,,0,0,0,,{\pos(744,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}Y
+Dialogue: 3,0:00:07.58,0:00:08.55,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs115\fscx118\fscy118\t(0,100,\fscx100\fscy100)}REVENDERLAS
+Dialogue: 3,0:00:08.04,0:00:08.55,Cartel,,0,0,0,,{\pos(165,1335)\an4\fs52\fscx118\fscy118\t(0,100,\fscx100\fscy100)}HASTA
+Dialogue: 3,0:00:08.20,0:00:08.55,Cartel,,0,0,0,,{\pos(342,1335)\an4\fs52\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EN
+Dialogue: 3,0:00:10.50,0:00:10.86,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}COMUNIDAD
+Dialogue: 3,0:00:10.34,0:00:10.86,Cartel,,0,0,0,,{\pos(878,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}NUESTRA
+Dialogue: 3,0:00:10.26,0:00:10.86,Cartel,,0,0,0,,{\pos(626,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EN
+Dialogue: 3,0:00:11.14,0:00:11.62,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}ENSEÑAMOS
+Dialogue: 3,0:00:10.86,0:00:11.62,Cartel,,0,0,0,,{\pos(877,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}TE
+Dialogue: 3,0:00:11.42,0:00:11.62,Cartel,,0,0,0,,{\pos(203,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CÓMO
+Dialogue: 3,0:00:12.10,0:00:12.94,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs110\fscx118\fscy118\t(0,100,\fscx100\fscy100)}PROVEEDORES
+Dialogue: 3,0:00:11.62,0:00:12.94,Cartel,,0,0,0,,{\pos(907,1168)\an6\fs50\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CONTACTAR
+Dialogue: 3,0:00:13.42,0:00:13.80,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}PEDIDOS
+Dialogue: 3,0:00:13.20,0:00:13.80,Cartel,,0,0,0,,{\pos(781,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}TUS
+Dialogue: 3,0:00:12.94,0:00:13.80,Cartel,,0,0,0,,{\pos(665,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}REALIZAR
+Dialogue: 3,0:00:14.08,0:00:15.00,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}IMPORTAR
+Dialogue: 3,0:00:13.80,0:00:15.00,Cartel,,0,0,0,,{\pos(824,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}E
+Dialogue: 3,0:00:14.50,0:00:15.00,Cartel,,0,0,0,,{\pos(256,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DIRECTAMENTE
+Dialogue: 3,0:00:15.40,0:00:15.58,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}PUERTA
+Dialogue: 3,0:00:15.24,0:00:15.58,Cartel,,0,0,0,,{\pos(753,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}LA
+Dialogue: 3,0:00:15.00,0:00:15.58,Cartel,,0,0,0,,{\pos(666,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}HASTA
+Dialogue: 3,0:00:15.86,0:00:16.38,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CASA
+Dialogue: 3,0:00:15.78,0:00:16.38,Cartel,,0,0,0,,{\pos(687,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}TU
+Dialogue: 3,0:00:15.58,0:00:16.38,Cartel,,0,0,0,,{\pos(601,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DE
+Dialogue: 3,0:00:16.54,0:00:16.86,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}VIENES
+Dialogue: 3,0:00:16.38,0:00:16.86,Cartel,,0,0,0,,{\pos(732,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}NO
+Dialogue: 3,0:00:16.80,0:00:16.86,Cartel,,0,0,0,,{\pos(348,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}A
+Dialogue: 3,0:00:16.86,0:00:17.20,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}PROBAR
+Dialogue: 3,0:00:17.20,0:00:17.70,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}NOSOTROS
+Dialogue: 3,0:00:17.32,0:00:17.70,Cartel,,0,0,0,,{\pos(244,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}YA
+Dialogue: 3,0:00:17.44,0:00:17.70,Cartel,,0,0,0,,{\pos(331,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}HICIMOS
+Dialogue: 3,0:00:18.00,0:00:18.38,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}TI
+Dialogue: 3,0:00:17.84,0:00:18.38,Cartel,,0,0,0,,{\pos(589,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}POR
+Dialogue: 3,0:00:17.70,0:00:18.38,Cartel,,0,0,0,,{\pos(462,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}ESO
+Dialogue: 3,0:00:18.68,0:00:19.06,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}APRENDER
+Dialogue: 3,0:00:18.38,0:00:19.06,Cartel,,0,0,0,,{\pos(834,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}QUIERES
+Dialogue: 3,0:00:18.98,0:00:19.06,Cartel,,0,0,0,,{\pos(246,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}A
+Dialogue: 3,0:00:19.30,0:00:20.02,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs105\fscx118\fscy118\t(0,100,\fscx100\fscy100)}DIRECTAMENTE
+Dialogue: 3,0:00:19.06,0:00:20.02,Cartel,,0,0,0,,{\pos(905,1172)\an6\fs48\fscx118\fscy118\t(0,100,\fscx100\fscy100)}COMPRAR
+Dialogue: 3,0:00:19.86,0:00:20.02,Cartel,,0,0,0,,{\pos(175,1328)\an4\fs48\fscx118\fscy118\t(0,100,\fscx100\fscy100)}A
+Dialogue: 3,0:00:20.02,0:00:20.72,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CHINITOS
+Dialogue: 3,0:00:20.72,0:00:21.70,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}FABRICANTES
+Dialogue: 3,0:00:21.14,0:00:21.70,Cartel,,0,0,0,,{\pos(167,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}Y
+Dialogue: 3,0:00:21.36,0:00:21.70,Cartel,,0,0,0,,{\pos(221,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}COMENZAR
+Dialogue: 3,0:00:21.98,0:00:22.68,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}NEGOCIO
+Dialogue: 3,0:00:21.82,0:00:22.68,Cartel,,0,0,0,,{\pos(786,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}PROPIO
+Dialogue: 3,0:00:21.70,0:00:22.68,Cartel,,0,0,0,,{\pos(573,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}TU
+Dialogue: 3,0:00:22.68,0:00:23.15,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}ESCRÍBEME
+Dialogue: 3,0:00:23.06,0:00:23.15,Cartel,,0,0,0,,{\pos(235,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}AL
+Dialogue: 3,0:00:24.70,0:00:24.88,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EXPLICO
+Dialogue: 3,0:00:24.44,0:00:24.88,Cartel,,0,0,0,,{\pos(769,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}TE
+Dialogue: 3,0:00:24.22,0:00:24.88,Cartel,,0,0,0,,{\pos(687,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}Y
+Dialogue: 3,0:00:25.04,0:00:25.88,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EMPEZAR
+Dialogue: 3,0:00:24.88,0:00:25.88,Cartel,,0,0,0,,{\pos(798,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}CÓMO

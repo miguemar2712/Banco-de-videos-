@@ -1,0 +1,159 @@
+{
+ "voz": "videos/voz-59-voz.m4a",
+ "salida": "out/bolsas-12-dolares.mp4",
+ "titulo": [
+  "Bolsas",
+  "desde $12"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-59-palabras.json",
+ "claves": [
+  "bolsas",
+  "hermosas",
+  "calidad",
+  "12",
+  "china",
+  "comprarlas",
+  "revenderlas",
+  "50",
+  "60",
+  "comunidad",
+  "proveedores",
+  "pedidos",
+  "importar",
+  "puerta",
+  "casa",
+  "probar",
+  "ti",
+  "aprender",
+  "chinitos",
+  "fabricantes",
+  "negocio",
+  "enlace",
+  "perfil",
+  "empezar"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.0,
+   "clip": "videos/clip-ag-1080.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 2.0,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 3.2,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 10.0
+  },
+  {
+   "hasta": 4.2,
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 5.9,
+   "clip": "videos/broll/mk-20215.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 7.4,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 26.0
+  },
+  {
+   "hasta": 8.6,
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 10.2,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 6.5
+  },
+  {
+   "hasta": 11.5,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 12.9,
+   "clip": "videos/broll/mk-4939.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 14.0,
+   "clip": "videos/broll/mk-36131.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 15.2,
+   "clip": "videos/broll/mk-30100.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 16.4,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 18.3,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 20.0,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 21.3,
+   "clip": "videos/broll/mk-12522.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 22.6,
+   "clip": "videos/clip-l-1080.mp4",
+   "desde": 6.0
+  },
+  {
+   "hasta": 24.2,
+   "clip": "videos/clip-q-1080.mp4",
+   "desde": 7.5
+  },
+  {
+   "hasta": 25.53,
+   "clip": "videos/clip-j-1080.mp4",
+   "desde": 16.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 3.5,
+   "a": 4.2,
+   "grande": "$12",
+   "cursiva": "dólares",
+   "cursiva_de": 3.62,
+   "y": 1050
+  },
+  {
+   "de": 8.6,
+   "a": 10.2,
+   "grande": "$50 o $60",
+   "cursiva": "revenderlas en",
+   "cursiva_de": 8.72,
+   "y": 1050
+  },
+  {
+   "de": 23.2,
+   "a": 24.2,
+   "grande": "ENLACE",
+   "cursiva": "en mi perfil",
+   "cursiva_de": 23.32,
+   "y": 1050
+  }
+ ]
+}

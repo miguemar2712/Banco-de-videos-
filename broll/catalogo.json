@@ -543,6 +543,9 @@
     },
     {
      "id": 42664
+    },
+    {
+     "id": 5914
     }
    ]
   },
@@ -567,6 +570,14 @@
    "tomas": [
     {
      "id": 4874
+    }
+   ]
+  },
+  "tiempo": {
+   "descripcion": "Reloj de arena / perder tiempo",
+   "tomas": [
+    {
+     "id": 28889
     }
    ]
   }

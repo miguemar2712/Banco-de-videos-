@@ -117,49 +117,49 @@
    "de": 2.6,
    "a": 4.6,
    "img": "ediciones/que-importar-precios/img/ej1-compra.png",
-   "ancho": 520,
-   "x": 20,
-   "y": 960
+   "ancho": 510,
+   "x": 25,
+   "y": 930
   },
   {
    "de": 3.7,
    "a": 4.6,
    "img": "ediciones/que-importar-precios/img/ej1-venta.png",
-   "ancho": 520,
-   "x": 540,
-   "y": 960
+   "ancho": 510,
+   "x": 545,
+   "y": 930
   },
   {
    "de": 4.6,
    "a": 6.7,
    "img": "ediciones/que-importar-precios/img/ej2-compra.png",
-   "ancho": 520,
-   "x": 20,
-   "y": 960
+   "ancho": 510,
+   "x": 25,
+   "y": 930
   },
   {
    "de": 5.7,
    "a": 6.7,
    "img": "ediciones/que-importar-precios/img/ej2-venta.png",
-   "ancho": 520,
-   "x": 540,
-   "y": 960
+   "ancho": 510,
+   "x": 545,
+   "y": 930
   },
   {
    "de": 6.7,
    "a": 9.0,
    "img": "ediciones/que-importar-precios/img/ej3-compra.png",
-   "ancho": 520,
-   "x": 20,
-   "y": 960
+   "ancho": 510,
+   "x": 25,
+   "y": 930
   },
   {
    "de": 7.8,
    "a": 9.0,
    "img": "ediciones/que-importar-precios/img/ej3-venta.png",
-   "ancho": 520,
-   "x": 540,
-   "y": 960
+   "ancho": 510,
+   "x": 545,
+   "y": 930
   }
  ]
 }

@@ -132,5 +132,31 @@
    "ancho": 495
   }
  ],
- "subs_encima": true
+ "subs_encima": true,
+ "textos": [
+  {
+   "de": 3.0,
+   "a": 5.1,
+   "grande": "$12",
+   "cursiva": "véndela en $50",
+   "cursiva_de": 4.02,
+   "y": 1290
+  },
+  {
+   "de": 5.8,
+   "a": 7.35,
+   "grande": "$11",
+   "cursiva": "véndela en $60",
+   "cursiva_de": 6.9,
+   "y": 1290
+  },
+  {
+   "de": 7.98,
+   "a": 9.7,
+   "grande": "$14",
+   "cursiva": "véndela en $50",
+   "cursiva_de": 9.22,
+   "y": 1290
+  }
+ ]
 }

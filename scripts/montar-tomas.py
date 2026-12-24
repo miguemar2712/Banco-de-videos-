@@ -320,7 +320,10 @@ def main():
             tam = x.get('tam', min(300, int(100 * 940 / fa.getlength(x['grande']))))   # que nunca se salga (≤ 940 px)
             cadena += dt(x['grande'], 'ArchivoBlack-Regular.ttf', tam, x.get('y', 780 if plan.get('mapa') else 640), a, '-')
         if x.get('cursiva'):
-            cadena += dt(x['cursiva'], 'PlayfairDisplay-Italic.ttf', 170, x.get('y', 780 if plan.get('mapa') else 640) + 325, x.get('cursiva_de', a + .3), '+')
+            from PIL import ImageFont
+            fc = ImageFont.truetype(os.path.join(FUENTES, 'PlayfairDisplay-Italic.ttf'), 100)
+            tc = min(170, int(100 * 940 / fc.getlength(x['cursiva'])))     # que la cursiva tampoco se salga
+            cadena += dt(x['cursiva'], 'PlayfairDisplay-Italic.ttf', tc, x.get('y', 780 if plan.get('mapa') else 640) + 325, x.get('cursiva_de', a + .3), '+')
     extra = []
     carpeta = os.path.join(RAIZ, os.path.dirname(sys.argv[1]))
     bandera = bool(plan.get('titulo')) and plan.get('logo', 'mapa') == 'bandera'

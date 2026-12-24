@@ -340,7 +340,9 @@ def main():
             cadena += f",subtitles=filename='{ass}':fontsdir='{fdir}'"
         ass = os.path.join(carpeta, 'subs.ass'); txt = hacer_ass(plan, total, 'subs'); open(ass, 'w').write(txt)
         if not plan.get('textura'):         # por defecto: letras blancas lisas, sin manchas (gusto de @delcarmen__1)
-            cadena += f",subtitles=filename='{ass}':fontsdir='{fdir}'"
+            subs_luego = f",subtitles=filename='{ass}':fontsdir='{fdir}'"
+            if not (plan.get('subs_encima') and plan.get('imagenes')):   # subs_encima: subtítulos por encima de las imágenes
+                cadena += subs_luego; subs_luego = ''
         else:                               # opcional: textura gastada dentro de las letras
             solo = os.path.join(carpeta, 'subs-mascara.ass')        # solo las letras (sin resplandor) para la máscara de desgaste
             open(solo, 'w').write(''.join(l for l in txt.splitlines(True) if 'CartelGlow,' not in l))
@@ -362,6 +364,8 @@ def main():
         de, a = x['de'], x['a']
         cadena += (f"[vi{j}];[{idx}:v]scale={x.get('ancho', 380)}:-1,format=rgba,fade=t=in:st={de}:d=0.1:alpha=1[im{j}];"
                    f"[vi{j}][im{j}]overlay=x={x.get('x', '(W-w)/2')}:y={x.get('y', 590)}:enable='between(t,{de},{a})':shortest=1")
+    if plan.get('subs_encima') and plan.get('imagenes') and plan.get('subtitulos') == 'cartel' and not plan.get('textura'):
+        cadena += subs_luego
     audio = f'[{nv}:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000'
     sons = plan.get('sonidos', [])     # efectos SOLO si ella los pide: [{"t": 4.95, "archivo": "assets/sonidos/mk-866.mp3", "vol": .55}]
     if sons:

@@ -27,8 +27,6 @@ Dialogue: 3,0:00:01.72,0:00:02.60,Cartel,,0,0,0,,{\pos(678,1161)\an6\fs55\fscx11
 Dialogue: 3,0:00:02.74,0:00:03.01,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}COMPRAS
 Dialogue: 3,0:00:02.60,0:00:03.01,Cartel,,0,0,0,,{\pos(807,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}LO
 Dialogue: 3,0:00:02.94,0:00:03.01,Cartel,,0,0,0,,{\pos(273,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EN
-Dialogue: 3,0:00:04.80,0:00:05.05,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}COMPRAS
-Dialogue: 3,0:00:04.62,0:00:05.05,Cartel,,0,0,0,,{\pos(807,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}LO
 Dialogue: 3,0:00:06.88,0:00:07.15,Cartel,,0,0,0,,{\pos(540,1250)\an5\fs120\fscx118\fscy118\t(0,100,\fscx100\fscy100)}COMPRAS
 Dialogue: 3,0:00:06.72,0:00:07.15,Cartel,,0,0,0,,{\pos(807,1161)\an6\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}LO
 Dialogue: 3,0:00:07.10,0:00:07.15,Cartel,,0,0,0,,{\pos(273,1339)\an4\fs55\fscx118\fscy118\t(0,100,\fscx100\fscy100)}EN

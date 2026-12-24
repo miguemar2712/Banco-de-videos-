@@ -16,7 +16,7 @@ Style: CartelGlow,Montserrat Black,80,&H10000000,&H10000000,&H10000000,&H0000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:15.45,Sombra,,0,0,0,,{\pos(546,319)\blur7\fnPlayfair Display ExtraBold\i1\fs146}¿Qué importar
-Dialogue: 1,0:00:00.00,0:00:15.45,Titulo,,0,0,0,,{\pos(540,310)\fnPlayfair Display ExtraBold\i1\fs146}¿Qué importar
-Dialogue: 0,0:00:00.00,0:00:15.45,Sombra,,0,0,0,,{\pos(546,409)\blur7\fnPlayfair Display ExtraBold\i1\fs146}desde China?
-Dialogue: 1,0:00:00.00,0:00:15.45,Titulo,,0,0,0,,{\pos(540,400)\fnPlayfair Display ExtraBold\i1\fs146}desde China?
+Dialogue: 0,0:00:00.00,0:00:14.65,Sombra,,0,0,0,,{\pos(546,319)\blur7\fnPlayfair Display ExtraBold\i1\fs146}¿Qué importar
+Dialogue: 1,0:00:00.00,0:00:14.65,Titulo,,0,0,0,,{\pos(540,310)\fnPlayfair Display ExtraBold\i1\fs146}¿Qué importar
+Dialogue: 0,0:00:00.00,0:00:14.65,Sombra,,0,0,0,,{\pos(546,409)\blur7\fnPlayfair Display ExtraBold\i1\fs146}desde China?
+Dialogue: 1,0:00:00.00,0:00:14.65,Titulo,,0,0,0,,{\pos(540,400)\fnPlayfair Display ExtraBold\i1\fs146}desde China?

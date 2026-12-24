@@ -1,12 +1,12 @@
 {
- "voz": "videos/voz-61-voz.m4a",
+ "voz": "videos/voz-55-voz.m4a",
  "salida": "out/que-importar-precios-v2.mp4",
  "titulo": [
   "¿Qué importar",
   "desde China?"
  ],
  "subtitulos": "cartel",
- "palabras": "videos/voz-61-palabras.json",
+ "palabras": "videos/voz-55-palabras.json",
  "claves": [
   "importar",
   "china",
@@ -36,96 +36,96 @@
    "desde": 7.0
   },
   {
-   "hasta": 2.2,
+   "hasta": 2.6,
    "clip": "videos/clip-at-1080.mp4",
    "desde": 1.0
   },
   {
-   "hasta": 3.54,
+   "hasta": 3.6,
    "clip": "videos/clip-u-1080.mp4",
    "desde": 1.0
   },
   {
-   "hasta": 5.2,
+   "hasta": 4.6,
    "clip": "videos/clip-ac-1080.mp4",
    "desde": 20.0
   },
   {
-   "hasta": 6.28,
+   "hasta": 5.6,
    "clip": "videos/clip-f-1080.mp4",
    "desde": 2.0
   },
   {
-   "hasta": 7.4,
+   "hasta": 6.7,
    "clip": "videos/clip-ai-1080.mp4",
    "desde": 11.0
   },
   {
-   "hasta": 8.58,
+   "hasta": 7.8,
    "clip": "videos/clip-al-1080.mp4",
    "desde": 13.5
   },
   {
-   "hasta": 9.78,
+   "hasta": 9.0,
    "clip": "videos/clip-s-1080.mp4",
    "desde": 8.0
   },
   {
-   "hasta": 10.38,
+   "hasta": 9.6,
    "clip": "videos/clip-u-1080.mp4",
    "desde": 20.0
   },
   {
-   "hasta": 11.18,
+   "hasta": 10.4,
    "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
    "desde": 0
   },
   {
-   "hasta": 11.78,
+   "hasta": 11.0,
    "clip": "videos/clip-ao-1080.mp4",
    "desde": 11.0
   },
   {
-   "hasta": 12.38,
+   "hasta": 11.6,
    "clip": "videos/clip-af-1080.mp4",
    "desde": 14.0
   },
   {
-   "hasta": 13.08,
+   "hasta": 12.3,
    "clip": "videos/clip-ak-1080.mp4",
    "desde": 5.0
   },
   {
-   "hasta": 14.28,
+   "hasta": 13.5,
    "clip": "videos/clip-t-1080.mp4",
    "desde": 8.0
   },
   {
-   "hasta": 15.45,
+   "hasta": 14.65,
    "clip": "videos/clip-aq-1080.mp4",
    "desde": 20.0
   }
  ],
  "imagenes": [
   {
-   "de": 2.2,
-   "a": 5.1,
+   "de": 2.55,
+   "a": 4.55,
    "img": "assets/productos-precios/producto-1.png",
    "x": 295,
    "y": 744,
    "ancho": 482
   },
   {
-   "de": 5.2,
-   "a": 7.35,
+   "de": 4.58,
+   "a": 6.65,
    "img": "assets/productos-precios/producto-2.png",
    "x": 227,
    "y": 765,
    "ancho": 632
   },
   {
-   "de": 7.4,
-   "a": 9.7,
+   "de": 6.68,
+   "a": 8.95,
    "img": "assets/productos-precios/producto-3.png",
    "x": 288,
    "y": 731,
@@ -135,27 +135,27 @@
  "subs_encima": true,
  "textos": [
   {
-   "de": 3.0,
-   "a": 5.1,
+   "de": 3.06,
+   "a": 4.55,
    "grande": "$12",
    "cursiva": "véndela en $50",
-   "cursiva_de": 4.02,
+   "cursiva_de": 4.08,
    "y": 1290
   },
   {
-   "de": 5.8,
-   "a": 7.35,
+   "de": 5.1,
+   "a": 6.65,
    "grande": "$11",
    "cursiva": "véndela en $60",
-   "cursiva_de": 6.9,
+   "cursiva_de": 6.22,
    "y": 1290
   },
   {
-   "de": 7.98,
-   "a": 9.7,
+   "de": 7.2,
+   "a": 8.95,
    "grande": "$14",
    "cursiva": "véndela en $50",
-   "cursiva_de": 9.22,
+   "cursiva_de": 8.44,
    "y": 1290
   }
  ]

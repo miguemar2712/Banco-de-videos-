@@ -77,7 +77,7 @@
   "Fotos de ejemplo con precio (compra/venta): NO ponerlas; ella las coloca después. Entregar solo video + audio (que-importar-precios).",
   "No repetir sus fotos de fábrica (costureras/empacando) en cada video: alternar con clips de costura de marroquinería (mk-14950, 14949…) y otros nuevos. Para 'China' no usar la Gran Muralla; usar ciudad china iluminada (Shanghái de noche, mk-31093) o similar.",
   "Si pide 'no uses los mismos videos': revisar los tomas.json de los últimos ~8 videos y usar solo segmentos (clip+segundo) de su colección que no salieron ahí + b-roll nuevo.",
-  "Con fotos de ejemplo de productos: escribir SIEMPRE las cifras de cada una debajo de la foto mientras sale (grande '$12' cuando lo dice + cursiva 'véndela en $50' cuando lo dice, y 1290)."
+  "Con fotos de ejemplo de productos: NO cambiar el ritmo de su audio nunca. Las fotos y las cifras siguen a la voz: foto desde 'Lo compras' hasta el siguiente; grande '$12' al decir 12 + cursiva 'véndela en $50' al decir 50 (y 1290)."
  ],
  "nicho": "Importaciones desde China. Usa marketing digital en redes para atraer clientes a su programa de importación (incluye proveedores seguros y confiables).",
  "objetivo": "Vender su programa de importación: cada video debe generar confianza y cerrar con CTA hacia el programa.",

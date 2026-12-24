@@ -1,0 +1,136 @@
+{
+ "voz": "videos/voz-61-voz.m4a",
+ "salida": "out/que-importar-precios-v2.mp4",
+ "titulo": [
+  "¿Qué importar",
+  "desde China?"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-61-palabras.json",
+ "claves": [
+  "importar",
+  "china",
+  "esto",
+  "12",
+  "50",
+  "11",
+  "60",
+  "14",
+  "proveedores",
+  "rubros",
+  "precios",
+  "escríbeme",
+  "link",
+  "perfil",
+  "cómo"
+ ],
+ "tomas": [
+  {
+   "hasta": 0.9,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 3.5
+  },
+  {
+   "hasta": 1.7,
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 2.2,
+   "clip": "videos/clip-at-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 3.54,
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 5.2,
+   "clip": "videos/clip-ac-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 6.28,
+   "clip": "videos/clip-f-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 7.4,
+   "clip": "videos/clip-ai-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 8.58,
+   "clip": "videos/clip-al-1080.mp4",
+   "desde": 13.5
+  },
+  {
+   "hasta": 9.78,
+   "clip": "videos/clip-s-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 10.38,
+   "clip": "videos/clip-u-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 11.18,
+   "clip": "assets/fabrica-bolsas/costureras-bolsas.png",
+   "desde": 0
+  },
+  {
+   "hasta": 11.78,
+   "clip": "videos/clip-ao-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 12.38,
+   "clip": "videos/clip-af-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 13.08,
+   "clip": "videos/clip-ak-1080.mp4",
+   "desde": 5.0
+  },
+  {
+   "hasta": 14.28,
+   "clip": "videos/clip-t-1080.mp4",
+   "desde": 8.0
+  },
+  {
+   "hasta": 15.45,
+   "clip": "videos/clip-aq-1080.mp4",
+   "desde": 20.0
+  }
+ ],
+ "imagenes": [
+  {
+   "de": 2.2,
+   "a": 5.1,
+   "img": "assets/productos-precios/producto-1.png",
+   "x": 295,
+   "y": 744,
+   "ancho": 482
+  },
+  {
+   "de": 5.2,
+   "a": 7.35,
+   "img": "assets/productos-precios/producto-2.png",
+   "x": 227,
+   "y": 765,
+   "ancho": 632
+  },
+  {
+   "de": 7.4,
+   "a": 9.7,
+   "img": "assets/productos-precios/producto-3.png",
+   "x": 288,
+   "y": 731,
+   "ancho": 495
+  }
+ ],
+ "subs_encima": true
+}

@@ -1,0 +1,163 @@
+{
+ "voz": "videos/voz-64-voz.m4a",
+ "salida": "out/bolsos-10-12.mp4",
+ "titulo": [
+  "Bolsos",
+  "de $10 o $12"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-64-palabras.json",
+ "claves": [
+  "bolsos",
+  "china",
+  "10",
+  "12",
+  "revenderlos",
+  "60",
+  "más",
+  "viajar",
+  "inglés",
+  "inversiones",
+  "enormes",
+  "mercancía",
+  "puerta",
+  "casa",
+  "redes",
+  "sociales",
+  "proveedores",
+  "compras",
+  "importaciones",
+  "paso",
+  "intermediarios",
+  "negocio",
+  "aprender",
+  "importar",
+  "información"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.1,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 2.2,
+   "clip": "videos/broll/mk-30174.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 3.3,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 4.5
+  },
+  {
+   "hasta": 5.2,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 8.5
+  },
+  {
+   "hasta": 5.8,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 14.3
+  },
+  {
+   "hasta": 7.1,
+   "clip": "videos/broll/mk-7140.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 7.7,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 16.5
+  },
+  {
+   "hasta": 9.6,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 12.5
+  },
+  {
+   "hasta": 11.0,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 12.0,
+   "clip": "videos/clip-n-1080.mp4",
+   "desde": 3.5
+  },
+  {
+   "hasta": 13.9,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 19.5
+  },
+  {
+   "hasta": 15.9,
+   "clip": "videos/broll/mk-12528.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 16.8,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 23.0
+  },
+  {
+   "hasta": 18.6,
+   "clip": "videos/broll/mk-30062.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 20.1,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 21.5
+  },
+  {
+   "hasta": 21.8,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 25.3
+  },
+  {
+   "hasta": 23.1,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 27.0
+  },
+  {
+   "hasta": 24.73,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 10.5
+  }
+ ],
+ "textos": [
+  {
+   "de": 2.5,
+   "a": 3.3,
+   "grande": "$10 o $12",
+   "cursiva": "por tan solo",
+   "cursiva_de": 2.62,
+   "y": 1050
+  },
+  {
+   "de": 4.2,
+   "a": 5.2,
+   "grande": "$60",
+   "cursiva": "o más",
+   "cursiva_de": 4.32,
+   "y": 1050
+  },
+  {
+   "de": 17.8,
+   "a": 18.6,
+   "grande": "PASO A PASO",
+   "cursiva": "importaciones",
+   "cursiva_de": 17.92,
+   "y": 1050
+  },
+  {
+   "de": 23.2,
+   "a": 24.3,
+   "grande": "IMPORTAR",
+   "cursiva": "comenta",
+   "cursiva_de": 23.32,
+   "y": 1050
+  }
+ ]
+}

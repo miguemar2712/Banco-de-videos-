@@ -1,0 +1,155 @@
+{
+ "voz": "videos/voz-65-voz.m4a",
+ "salida": "out/bolsos-margenes.mp4",
+ "titulo": [
+  "Bolsos",
+  "desde $10"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-65-palabras.json",
+ "claves": [
+  "mercancía",
+  "elevados",
+  "revender",
+  "directamente",
+  "china",
+  "márgenes",
+  "ganancia",
+  "bolsos",
+  "10",
+  "15",
+  "50",
+  "60",
+  "más",
+  "casa",
+  "tienda",
+  "física",
+  "cantidades",
+  "proveedores",
+  "proceso",
+  "importaciones",
+  "grande",
+  "dónde",
+  "comprar",
+  "aprender",
+  "información"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.1,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 3.1,
+   "clip": "videos/broll/mk-34707.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 4.5,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 5.0,
+   "clip": "videos/broll/mk-28646.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 7.0,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 9.5
+  },
+  {
+   "hasta": 8.9,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 7.0
+  },
+  {
+   "hasta": 10.2,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 11.0
+  },
+  {
+   "hasta": 11.6,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 13.0
+  },
+  {
+   "hasta": 12.9,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 13.8
+  },
+  {
+   "hasta": 14.8,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 5.5
+  },
+  {
+   "hasta": 16.4,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 15.0
+  },
+  {
+   "hasta": 18.2,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 19.6,
+   "clip": "videos/broll/mk-45527.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 21.0,
+   "clip": "videos/broll/mk-9478.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 22.8,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 22.0
+  },
+  {
+   "hasta": 24.2,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 25.4,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 24.5
+  },
+  {
+   "hasta": 27.67,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 27.2
+  }
+ ],
+ "textos": [
+  {
+   "de": 8.9,
+   "a": 10.2,
+   "grande": "$10 · $15",
+   "cursiva": "desde",
+   "cursiva_de": 9.02,
+   "y": 1050
+  },
+  {
+   "de": 11.0,
+   "a": 12.9,
+   "grande": "$50 · $60",
+   "cursiva": "o incluso más",
+   "cursiva_de": 12.4,
+   "y": 1050
+  },
+  {
+   "de": 25.6,
+   "a": 27.6,
+   "grande": "QUIERO APRENDER",
+   "cursiva": "comenta",
+   "cursiva_de": 25.72,
+   "y": 1050
+  }
+ ]
+}

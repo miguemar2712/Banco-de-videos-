@@ -1,0 +1,170 @@
+{
+ "voz": "videos/voz-66-voz.m4a",
+ "salida": "out/bolsos-350.mp4",
+ "titulo": [
+  "Tu negocio",
+  "con menos de $350"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-66-palabras.json",
+ "claves": [
+  "inversión",
+  "350",
+  "negocio",
+  "bolsos",
+  "modelos",
+  "china",
+  "10",
+  "12",
+  "15",
+  "revenderlos",
+  "70",
+  "85",
+  "secreto",
+  "comprar",
+  "importar",
+  "costos",
+  "ganancias",
+  "proveedores",
+  "mercancía",
+  "puerta",
+  "casa",
+  "miles",
+  "emprender",
+  "tienes",
+  "poco",
+  "importar",
+  "información"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.6,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 2.7,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 2.5
+  },
+  {
+   "hasta": 4.6,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 4.6
+  },
+  {
+   "hasta": 6.4,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 7.1
+  },
+  {
+   "hasta": 7.5,
+   "clip": "videos/broll/mk-20099.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 9.3,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 3.6
+  },
+  {
+   "hasta": 11.4,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 11.4
+  },
+  {
+   "hasta": 12.6,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 9.4
+  },
+  {
+   "hasta": 13.2,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 8.2
+  },
+  {
+   "hasta": 14.0,
+   "clip": "videos/broll/mk-17210.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 14.9,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 14.6
+  },
+  {
+   "hasta": 15.6,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 16.0
+  },
+  {
+   "hasta": 17.4,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 16.8
+  },
+  {
+   "hasta": 19.0,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 18.8
+  },
+  {
+   "hasta": 20.6,
+   "clip": "videos/clip-k-limpio.mp4",
+   "desde": 1.5
+  },
+  {
+   "hasta": 22.4,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 21.7
+  },
+  {
+   "hasta": 23.6,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 23.6
+  },
+  {
+   "hasta": 24.8,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 25.8
+  },
+  {
+   "hasta": 26.93,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 27.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 1.6,
+   "a": 2.7,
+   "grande": "$350",
+   "cursiva": "menos de",
+   "cursiva_de": 1.72,
+   "y": 1050
+  },
+  {
+   "de": 7.8,
+   "a": 9.3,
+   "grande": "$10 · $12 · $15",
+   "cursiva": "desde",
+   "cursiva_de": 7.92,
+   "y": 1050
+  },
+  {
+   "de": 10.2,
+   "a": 11.4,
+   "grande": "$70 · $85",
+   "cursiva": "revéndelos en",
+   "cursiva_de": 10.32,
+   "y": 1050
+  },
+  {
+   "de": 25.0,
+   "a": 26.9,
+   "grande": "QUIERO IMPORTAR",
+   "cursiva": "comenta",
+   "cursiva_de": 25.12,
+   "y": 1050
+  }
+ ]
+}

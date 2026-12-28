@@ -1,0 +1,172 @@
+{
+ "voz": "videos/voz-67-voz.m4a",
+ "salida": "out/consumidora-emprendedora.mp4",
+ "titulo": [
+  "De consumidora",
+  "a emprendedora"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-67-palabras.json",
+ "claves": [
+  "productos",
+  "tiendas",
+  "estados",
+  "unidos",
+  "china",
+  "diferencia",
+  "comprarlos",
+  "proveedores",
+  "intermediarios",
+  "increíbles",
+  "bolsas",
+  "11",
+  "conjuntos",
+  "17",
+  "accesorios",
+  "calzado",
+  "productos",
+  "revender",
+  "ganancias",
+  "casa",
+  "viajar",
+  "inversión",
+  "mercancía",
+  "puerta",
+  "2027",
+  "consumidora",
+  "emprendedora",
+  "importar",
+  "comenzar"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.7,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 2.9,
+   "clip": "videos/broll/mk-35875.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 4.2,
+   "clip": "videos/broll/mk-31043.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 6.5,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 2.8
+  },
+  {
+   "hasta": 7.4,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 17.2
+  },
+  {
+   "hasta": 9.5,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 5.8
+  },
+  {
+   "hasta": 10.7,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 10.3
+  },
+  {
+   "hasta": 12.0,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 8.4
+  },
+  {
+   "hasta": 12.8,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 14.0
+  },
+  {
+   "hasta": 13.3,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 11.5
+  },
+  {
+   "hasta": 14.3,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 15.1
+  },
+  {
+   "hasta": 16.4,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 15.9
+  },
+  {
+   "hasta": 18.3,
+   "clip": "videos/broll/mk-3298.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 20.5,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 18.2
+  },
+  {
+   "hasta": 22.2,
+   "clip": "videos/clip-av-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 23.0,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 24.0,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 12.3
+  },
+  {
+   "hasta": 26.5,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 20.5
+  },
+  {
+   "hasta": 29.05,
+   "clip": "videos/clip-bj-1080.mp4",
+   "desde": 26.5
+  }
+ ],
+ "textos": [
+  {
+   "de": 9.9,
+   "a": 10.7,
+   "grande": "$11",
+   "cursiva": "bolsas desde",
+   "cursiva_de": 10.02,
+   "y": 1050
+  },
+  {
+   "de": 11.0,
+   "a": 12.0,
+   "grande": "$17",
+   "cursiva": "conjuntos desde",
+   "cursiva_de": 11.12,
+   "y": 1050
+  },
+  {
+   "de": 23.3,
+   "a": 24.0,
+   "grande": "2027",
+   "cursiva": "este",
+   "cursiva_de": 23.42,
+   "y": 1050
+  },
+  {
+   "de": 27.4,
+   "a": 29.0,
+   "grande": "IMPORTAR",
+   "cursiva": "comenta",
+   "cursiva_de": 27.52,
+   "y": 1050
+  }
+ ]
+}

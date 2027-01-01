@@ -1,0 +1,226 @@
+{
+ "voz": "videos/voz-70-voz.m4a",
+ "salida": "out/2027-emprende-bolsas.mp4",
+ "titulo": [
+  "Este 2027",
+  "comienza a hacerlo"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-70-palabras.json",
+ "claves": [
+  "2027",
+  "emprender",
+  "hacerlo",
+  "hermosas",
+  "bolsas",
+  "comprar",
+  "china",
+  "10",
+  "12",
+  "revenderlas",
+  "estados",
+  "unidos",
+  "60",
+  "70",
+  "80",
+  "modelo",
+  "viajar",
+  "inglés",
+  "miles",
+  "proveedores",
+  "compras",
+  "mercancía",
+  "puerta",
+  "casa",
+  "excusas",
+  "resultados",
+  "importar",
+  "importar",
+  "información"
+ ],
+ "reemplazos": {
+  "revenderense": "revenderlas en"
+ },
+ "tomas": [
+  {
+   "hasta": 1.0,
+   "clip": "videos/clip-bm-repisas-1080.mp4",
+   "desde": 1.5
+  },
+  {
+   "hasta": 2.5,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 0.5
+  },
+  {
+   "hasta": 3.6,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 5.2
+  },
+  {
+   "hasta": 4.4,
+   "clip": "videos/clip-bm-repisas-1080.mp4",
+   "desde": 2.6
+  },
+  {
+   "hasta": 5.2,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 6.1,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 9.0
+  },
+  {
+   "hasta": 6.9,
+   "clip": "videos/broll/mk-30175.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 7.8,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 2.2
+  },
+  {
+   "hasta": 8.9,
+   "clip": "videos/clip-bg-1080.mp4",
+   "desde": 20.0
+  },
+  {
+   "hasta": 9.5,
+   "clip": "videos/broll/mk-11751.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 11.4,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 19.5
+  },
+  {
+   "hasta": 12.6,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 10.0
+  },
+  {
+   "hasta": 13.4,
+   "clip": "videos/clip-bm-repisas-1080.mp4",
+   "desde": 0.2
+  },
+  {
+   "hasta": 14.8,
+   "clip": "videos/broll/mk-4007.mp4",
+   "desde": 6.3
+  },
+  {
+   "hasta": 16.0,
+   "clip": "videos/clip-bh-1080.mp4",
+   "desde": 3.0
+  },
+  {
+   "hasta": 17.3,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 27.2
+  },
+  {
+   "hasta": 19.3,
+   "clip": "videos/clip-bi-1080.mp4",
+   "desde": 16.5
+  },
+  {
+   "hasta": 20.2,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 14.5
+  },
+  {
+   "hasta": 21.2,
+   "clip": "videos/clip-bl-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 22.3,
+   "clip": "videos/clip-k-limpio.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 23.4,
+   "clip": "videos/clip-bm-repisas-1080.mp4",
+   "desde": 0.9
+  },
+  {
+   "hasta": 24.4,
+   "clip": "videos/clip-bm-repisas-1080.mp4",
+   "desde": 3.2
+  },
+  {
+   "hasta": 25.4,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 17.3
+  },
+  {
+   "hasta": 26.4,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 24.5
+  },
+  {
+   "hasta": 27.3,
+   "clip": "videos/clip-bm-1080.mp4",
+   "desde": 22.0
+  },
+  {
+   "hasta": 29.17,
+   "clip": "videos/clip-bm-repisas-1080.mp4",
+   "desde": 2.3
+  }
+ ],
+ "textos": [
+  {
+   "de": 0.3,
+   "a": 1.0,
+   "grande": "2027",
+   "cursiva": "este",
+   "cursiva_de": 0.42,
+   "y": 1050
+  },
+  {
+   "de": 7.0,
+   "a": 7.8,
+   "grande": "$10 o $12",
+   "cursiva": "desde",
+   "cursiva_de": 7.12,
+   "y": 1050
+  },
+  {
+   "de": 9.5,
+   "a": 11.4,
+   "grande": "$60 · $70 · $80",
+   "cursiva": "hasta",
+   "cursiva_de": 10.8,
+   "y": 1050
+  },
+  {
+   "de": 23.5,
+   "a": 24.4,
+   "grande": "EXCUSAS",
+   "cursiva": "no sea de",
+   "cursiva_de": 23.62,
+   "y": 1050
+  },
+  {
+   "de": 24.2,
+   "a": 25.0,
+   "grande": "RESULTADOS",
+   "cursiva": "sino de",
+   "cursiva_de": 24.32,
+   "y": 1050
+  },
+  {
+   "de": 27.4,
+   "a": 29.1,
+   "grande": "IMPORTAR",
+   "cursiva": "escríbeme",
+   "cursiva_de": 27.52,
+   "y": 1050
+  }
+ ]
+}

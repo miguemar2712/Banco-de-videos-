@@ -96,14 +96,14 @@ def doble(capa, a, b, estilo, x, y, txt, tags='', sombra=(5, 8), blur=6):
 def grupos_cartel(pal):
     grupos, g = [], []
     for w in pal:
-        if g and (len(g) >= 3 or w['a'] - g[-1]['b'] > .3 or g[-1]['fin'] or (w['clave'] and g[-1]['clave'])
+        if g and (len(g) >= 3 or w.get('bajo') != g[-1].get('bajo') or w['a'] - g[-1]['b'] > .3 or g[-1]['fin'] or (w['clave'] and g[-1]['clave'])
                   or sum(len(x['t']) for x in g) + len(w['t']) > 22):   # dos claves seguidas (p. ej. colores) van separadas
             grupos.append(g); g = []
         g.append(w)
     return grupos + [g]
 
 
-def ass_cartel(grupos, Y):
+def ass_cartel(grupos, Y, Y_bajo=1640, chico_min=44):
     """Estilo 'cartel' (plantilla de CapCut tipo THE / QUICK / BROWN): letra Ultra con serifas, blanca con resplandor
     negro; la palabra más importante (la clave más larga, o la más larga) ENORME al centro; las de antes pequeñas arriba
     a la derecha y las de después pequeñas abajo a la izquierda. Cada palabra aparece cuando se dice."""
@@ -113,14 +113,16 @@ def ass_cartel(grupos, Y):
         f = ImageFont.truetype(fuente, 200); a, d = f.getmetrics()
         return f.getlength(t) * fs / (a + d)
     out = ''
+    Y0 = Y
     for k, g in enumerate(grupos):
+        Y = Y_bajo if g[0].get('bajo') else Y0   # subs_todas: durante un texto grande van más abajo
         fin = min(grupos[k + 1][0]['a'] if k + 1 < len(grupos) else g[-1]['b'] + .5, g[-1]['b'] + .7)
         cand = [j for j, w in enumerate(g) if w['clave']] or list(range(len(g)))
         i = max(cand, key=lambda j: len(g[j]['t']))
         grande = 120
         while ancho(g[i]['t'], grande) > 760 and grande > 50:
             grande -= 5
-        chico = max(44, min(56, int(grande * .46)))
+        chico = max(chico_min, min(max(56, chico_min), int(grande * .46)))
         w_g = ancho(g[i]['t'], grande); esp = max(ancho(' ', chico) * 1.6, chico * .4)
         izq, der = 540 - w_g / 2, 540 + w_g / 2
         partes = [(g[i], 540, Y, grande, '\\an5')]
@@ -205,16 +207,22 @@ def hacer_ass(plan, total, parte='todo'):
         claves = {c.lower() for c in plan.get('claves', [])}
         pal = []
         tapados = [(x['de'] - .05, x['a']) for x in plan.get('textos', [])] + [tuple(r) for r in plan.get('ocultar_subs', [])]   # ocultar_subs: [[de, a], ...]
+        todas = plan.get('subs_todas')   # cada palabra dicha sale; durante un texto grande va abajo (salvo si ya está en él)
         for w in ws:
-            if any(a <= w['start'] < b for a, b in tapados):
-                continue
             base = w['text'].strip().strip('.,¿?¡!')
+            bajo = False
+            if any(a <= w['start'] < b for a, b in tapados):
+                tx = [x for x in plan.get('textos', []) if x['de'] - .05 <= w['start'] < x['a']]
+                if not todas or not tx or any(base.lower() in (x.get('grande', '') + ' ' + x.get('cursiva', '')).lower() for x in tx):
+                    continue
+                bajo = True
             nuevo = rep.get(base.lower(), base)
             for i, p in enumerate(nuevo.split()):
-                pal.append(dict(t=p.upper(), a=w['start'], b=w['end'], clave=base.lower() in claves,
+                pal.append(dict(t=p.upper(), a=w['start'], b=w['end'], clave=base.lower() in claves, bajo=bajo,
                                 fin=(i == len(nuevo.split()) - 1) and w['text'].strip()[-1:] in '.,?!'))
         if plan['subtitulos'] == 'cartel':
-            return out + recortar_subs(ass_cartel(grupos_cartel(pal), plan.get('subs_y', 1250)), tapados)
+            c = ass_cartel(grupos_cartel(pal), plan.get('subs_y', 1250), plan.get('subs_y_bajo', 1640), plan.get('subs_chico_min', 44))
+            return out + recortar_subs(c, tapados)
         grupos, g = [], []
         for w in pal:
             if g and (len(g) >= 3 or w['a'] - g[-1]['b'] > .3 or g[-1]['fin'] or w['clave'] != g[-1]['clave']):

@@ -78,8 +78,9 @@ Banco de Motion Graphics **Level Up** · creado por **José Sibú**.
   busca nuevos en Mixkit y agrégalos al catálogo. Actualiza `usados.json` al entregar.
 - Montaje: transcribe la voz (`scripts/transcribir.py`), escribe `ediciones/<nombre>/tomas.json` (modelo:
   `ediciones/sets-deportivos-tomas/tomas.json`) y corre `.venv/bin/python scripts/montar-tomas.py ediciones/<nombre>/tomas.json`.
-- Textos grandes puntuales (p. ej. "$15 dólares"): campo `textos` del tomas.json. **Sin sonido de monedas**
-  ni efectos: solo su voz (lo probó y no lo quiere; `"sonidos"` queda disponible solo si lo vuelve a pedir).
+- Textos grandes puntuales (p. ej. "$15 dólares"): campo `textos` del tomas.json. **Si el audio que manda ya trae
+  sonido de monedas en los precios, se conserva tal cual** (usa el audio de SU archivo, no uno anterior). No agregues
+  otros efectos por tu cuenta (`"sonidos"` disponible si pide monedas en un audio que no las trae).
 - **NO usar celulares con grupos, chats o pedidos animados** (`scripts/chat-grupo.py` queda solo por si algún día lo pide): no le
   gustan. Para comunidad / pedidos / acompañamiento / link en mi perfil usa su mercancía o lugares con gente (mercado, bodega).
 - **Nada de personas caminando** (mercados, bodegas, fábricas con gente) **ni tomas acercadas que se vean borrosas**.

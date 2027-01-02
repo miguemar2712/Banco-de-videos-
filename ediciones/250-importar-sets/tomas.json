@@ -1,0 +1,218 @@
+{
+ "voz": "videos/voz-72-voz.m4a",
+ "salida": "out/250-importar-sets.mp4",
+ "titulo": [
+  "Con $250",
+  "empieza a importar"
+ ],
+ "subtitulos": "cartel",
+ "palabras": "videos/voz-72-palabras.json",
+ "subs_todas": true,
+ "subs_chico_min": 62,
+ "claves": [
+  "$250",
+  "suficientes",
+  "importar",
+  "conjuntos",
+  "deportivos",
+  "$24",
+  "10",
+  "sets",
+  "estados",
+  "unidos",
+  "vender",
+  "$70",
+  "$700",
+  "ventas",
+  "recuperar",
+  "inversión",
+  "$460",
+  "ganancia",
+  "semana",
+  "plataformas",
+  "marketplace",
+  "ebay",
+  "comunidad",
+  "negocio",
+  "casa",
+  "experiencia",
+  "china",
+  "productos",
+  "negocio"
+ ],
+ "tomas": [
+  {
+   "hasta": 1.2,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 2.8
+  },
+  {
+   "hasta": 2.2,
+   "clip": "videos/broll/mk-20107.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 3.6,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 5.3
+  },
+  {
+   "hasta": 4.8,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 6.6
+  },
+  {
+   "hasta": 6.6,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 12.3
+  },
+  {
+   "hasta": 7.7,
+   "clip": "videos/broll/mk-8764.mp4",
+   "desde": 2.0
+  },
+  {
+   "hasta": 9.8,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 9.2
+  },
+  {
+   "hasta": 11.6,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 10.5
+  },
+  {
+   "hasta": 13.1,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 15.2
+  },
+  {
+   "hasta": 15.2,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 20.3
+  },
+  {
+   "hasta": 16.3,
+   "clip": "videos/clip-ae-limpio.mp4",
+   "desde": 4.0
+  },
+  {
+   "hasta": 17.3,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 13.5
+  },
+  {
+   "hasta": 18.6,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 17.0
+  },
+  {
+   "hasta": 20.3,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 19.9
+  },
+  {
+   "hasta": 21.6,
+   "clip": "videos/clip-b-limpio.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 22.9,
+   "clip": "videos/clip-ap-1080.mp4",
+   "desde": 0.3
+  },
+  {
+   "hasta": 24.3,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 3.5
+  },
+  {
+   "hasta": 25.4,
+   "clip": "videos/broll/mk-31089.mp4",
+   "desde": 1.0
+  },
+  {
+   "hasta": 27.9,
+   "clip": "videos/clip-bo-1080.mp4",
+   "desde": 24.0
+  }
+ ],
+ "textos": [
+  {
+   "de": 0.0,
+   "a": 1.2,
+   "grande": "$250",
+   "cursiva": "son suficientes",
+   "cursiva_de": 0.7,
+   "y": 1050
+  },
+  {
+   "de": 4.2,
+   "a": 4.8,
+   "grande": "$24",
+   "cursiva": "los compras en",
+   "cursiva_de": 4.2,
+   "y": 1050
+  },
+  {
+   "de": 5.4,
+   "a": 6.6,
+   "grande": "10 sets",
+   "cursiva": "por $24",
+   "cursiva_de": 5.9,
+   "y": 1050
+  },
+  {
+   "de": 8.5,
+   "a": 9.8,
+   "grande": "$70",
+   "cursiva": "cada set",
+   "cursiva_de": 8.8,
+   "y": 1050
+  },
+  {
+   "de": 10.4,
+   "a": 11.6,
+   "grande": "$700",
+   "cursiva": "en ventas",
+   "cursiva_de": 10.8,
+   "y": 1050
+  },
+  {
+   "de": 13.7,
+   "a": 15.2,
+   "grande": "$460",
+   "cursiva": "de ganancia",
+   "cursiva_de": 14.4,
+   "y": 1050
+  },
+  {
+   "de": 26.5,
+   "a": 27.9,
+   "grande": "NEGOCIO",
+   "cursiva": "comenta",
+   "cursiva_de": 26.5,
+   "y": 1050
+  }
+ ],
+ "mapa_escala": 1.05,
+ "mapa_y": 70,
+ "imagenes": [
+  {
+   "de": 17.7,
+   "a": 18.6,
+   "img": "assets/logos/marketplace-icono.png",
+   "ancho": 378,
+   "x": 351,
+   "y": 590
+  },
+  {
+   "de": 18.6,
+   "a": 19.4,
+   "img": "assets/logos/ebay-icono.png",
+   "ancho": 378,
+   "x": 351,
+   "y": 590
+  }
+ ]
+}
